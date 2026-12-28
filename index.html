@@ -261,6 +261,7 @@ footer p{margin:6px auto;color:var(--muted);font-size:15px}
       <a href="#home">Home</a>
       <a href="#soundcheck">Soundcheck</a>
       <a href="#about">About</a>
+      <a href="#contact">Contact</a>
       <a class="join" href="#soundcheck">Join Soundcheck</a>
     </nav>
   </div>
@@ -321,7 +322,7 @@ footer p{margin:6px auto;color:var(--muted);font-size:15px}
 
   <div class="plum band">
     <div class="wrap">
-      <h2>Season 1 is open</h2>
+      <h2 id="season-h">Season 1 is open</h2>
       <div class="offers" style="grid-template-columns:minmax(0,1fr);max-width:620px">
         <div class="offer">
           <h3>Soundcheck, Season 1</h3>
@@ -360,14 +361,15 @@ footer p{margin:6px auto;color:var(--muted);font-size:15px}
       </div>
       <div class="start" id="start">
         <p><span>Season 1 starts:</span> <b id="start-date">date announced soon</b></p>
+        <p><span>Doors open:</span> <b id="doors-date">soon</b></p>
         <p><span>Sign-ups close:</span> <b>January 31, 2027</b></p>
         <p><span>Showcase:</span> <b>the week of March 29, 2027 (time TBD)</b></p>
       </div>
       <div class="btns">
-        <a class="btn gold" id="join-top" href="https://book.stripe.com/fZuaER2u0aaDgln0n28k802" target="_blank" rel="noopener">Join Soundcheck for $111</a>
+        <a class="btn gold pay" id="join-top" href="https://book.stripe.com/fZuaER2u0aaDgln0n28k802" target="_blank" rel="noopener">Join Soundcheck for $111</a>
         <a class="btn line" href="#week">What a week looks like</a>
       </div>
-      <p class="agree">By joining, you agree to the <a href="#policies">Soundcheck policies</a>.</p>
+      <p class="agree pay-note">By joining, you agree to the <a href="#policies">Soundcheck policies</a>. Need another way to pay? <a href="#contact">Message me</a>.</p>
     </div>
   </div>
 
@@ -439,10 +441,10 @@ footer p{margin:6px auto;color:var(--muted);font-size:15px}
 
   <div class="band cta">
     <div class="wrap">
-      <h2>Take one of the 8 spots.</h2>
-      <p class="lead">$111 for 8 weeks plus the showcase. You'll pay securely on Stripe.</p>
-      <div class="btns"><a class="btn gold" href="https://book.stripe.com/fZuaER2u0aaDgln0n28k802" target="_blank" rel="noopener">Join Soundcheck</a></div>
-      <p class="agree">By joining, you agree to the <a href="#policies">Soundcheck policies</a>.</p>
+      <h2 id="cta-h">Take one of the 8 spots.</h2>
+      <p class="lead" id="cta-p">$111 for 8 weeks plus the showcase. You'll pay securely on Stripe.</p>
+      <div class="btns"><a class="btn gold pay" id="join-cta" href="https://book.stripe.com/fZuaER2u0aaDgln0n28k802" target="_blank" rel="noopener">Join Soundcheck</a></div>
+      <p class="agree pay-note">By joining, you agree to the <a href="#policies">Soundcheck policies</a>. Need another way to pay? <a href="#contact">Message me</a>.</p>
     </div>
   </div>
 </section>
@@ -557,6 +559,22 @@ footer p{margin:6px auto;color:var(--muted);font-size:15px}
   </div>
 </section>
 
+<!-- ============ CONTACT ============ -->
+<section data-page="contact">
+  <div class="hero band">
+    <div class="wrap" style="display:block">
+      <p class="by">Contact</p>
+      <h1>Let's talk.</h1>
+      <p class="lead">Questions about Soundcheck, a collab, or you just wanna say hey? Hit me up. Email is the best way to reach me.</p>
+      <ul class="list" style="max-width:620px;margin-top:22px">
+        <li><b>Email:</b> <a href="mailto:elevatehervoicestudios@gmail.com">elevatehervoicestudios@gmail.com</a></li>
+        <li><b>Instagram:</b> <a href="https://www.instagram.com/elevate.hervoice" target="_blank" rel="noopener">@elevate.hervoice</a></li>
+        <li><b>Threads:</b> <a href="https://www.threads.net/@the.girlinthesong" target="_blank" rel="noopener">@the.girlinthesong</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
 <!-- ============ ABOUT ============ -->
 <section data-page="about">
   <div class="band hero">
@@ -591,7 +609,7 @@ footer p{margin:6px auto;color:var(--muted);font-size:15px}
 <footer class="band">
   <img src="img/emblem.jpg" alt="elevateHERvoice studios">
   <nav aria-label="Footer">
-    <a href="#home">Home</a><a href="#soundcheck">Soundcheck</a><a href="#about">About Leesh</a><a href="#policies">Policies</a>
+    <a href="#home">Home</a><a href="#soundcheck">Soundcheck</a><a href="#about">About Leesh</a><a href="#policies">Policies</a><a href="#contact">Contact</a>
     <a href="https://elevatehervoice.github.io" target="_blank" rel="noopener">ElevateHER Voice Studios ↗</a>
   </nav>
   <p>The Green Room Frequency is a community by <a href="https://elevatehervoice.github.io" target="_blank" rel="noopener" style="color:var(--gold2)">ElevateHER Voice Studios</a>. Everyone is welcome.</p>
@@ -603,6 +621,35 @@ footer p{margin:6px auto;color:var(--muted);font-size:15px}
   const START_DATE = "the week of February 8, 2027";
 
   if (START_DATE) document.getElementById('start-date').textContent = START_DATE;
+
+  /* ---- Leesh: sign-up settings ----
+     DOORS_OPEN: false shows "the green room opens soon" and sends people to your list.
+                 Change it to true on the day doors open, and the Join buttons go to Stripe.
+     LIST_LINK: your Google Form link for the waitlist
+     STRIPE_LINK: the Stripe payment link for Soundcheck
+     DOORS_DATE: the day doors open once you know it, e.g. "January 18" (leave "" for "soon") */
+  const DOORS_OPEN = false;
+  const LIST_LINK = "";
+  const STRIPE_LINK = "https://book.stripe.com/fZuaER2u0aaDgln0n28k802";
+  const DOORS_DATE = "";
+  {
+    const okLink = u => /^https:\/\//.test(u);
+    const pays = [...document.querySelectorAll('a.pay')];
+    if (DOORS_DATE) document.getElementById('doors-date').textContent = DOORS_DATE;
+    if (DOORS_OPEN) {
+      pays.forEach(a => { if (okLink(STRIPE_LINK)) a.href = STRIPE_LINK; });
+      document.getElementById('doors-date').closest('p').hidden = true;
+    } else {
+      document.getElementById('season-h').textContent = 'Season 1: doors open soon';
+      document.getElementById('cta-h').textContent = "We're getting the room ready.";
+      document.getElementById('cta-p').textContent = "Only 8 spots. Put your name on the list and you'll get the link before anybody else.";
+      document.querySelectorAll('.pay-note').forEach(n => { n.hidden = true; });
+      pays.forEach(a => {
+        if (okLink(LIST_LINK)) { a.href = LIST_LINK; a.textContent = 'Put me on the list'; }
+        else { a.removeAttribute('href'); a.removeAttribute('target'); a.setAttribute('aria-disabled', 'true'); a.style.cursor = 'default'; a.textContent = 'Doors open soon'; }
+      });
+    }
+  }
 
   /* ---- Leesh: welcome page settings (the page at #welcome) ----
      TELEGRAM_LINK: the group's invite link
