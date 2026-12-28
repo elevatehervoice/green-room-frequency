@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Green Room Frequency</title>
+<meta name="description" content="A weekly virtual singing room on Zoom. Practice all week, come sing in front of people, grow together. Soundcheck, Season 1: 8 weeks plus a live showcase, 8 spots.">
+<meta name="theme-color" content="#0a1d16">
+<link rel="icon" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<meta property="og:title" content="The Green Room Frequency">
+<meta property="og:description" content="A weekly virtual singing room on Zoom. Practice all week, come sing in front of people, grow together. Soundcheck, Season 1: 8 weeks plus a live showcase, 8 spots.">
+<meta property="og:image" content="https://elevatehervoice.github.io/green-room-frequency/img/share.jpg">
+<meta property="og:url" content="https://elevatehervoice.github.io/green-room-frequency/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400..700,0..100,0..1;1,9..144,400..700,0..100,0..1&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* The Green Room Frequency: a dressing room at night.
+   Velvet green walls, plum curtains, bulb-gold light, a cream call sheet. */
+:root{
+  color-scheme:dark;
+  --green:#0f2a20;--green2:#163b2d;--deep:#0a1d16;
+  --plum:#43183d;--plum2:#2e0f2a;
+  --gold:#e8b860;--gold2:#ffe3a8;--brass:#b9853a;
+  --cream:#f3ead6;--paper:#efe3c8;
+  --ink:#f3ead6;--ink-dark:#221b12;--muted:#cdc2a8;--muted-dark:#4f4636;
+  --serif:"Fraunces",Georgia,"Times New Roman",serif;
+  --sans:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 .9 0 0 0 0 .75 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  --swag:radial-gradient(circle at 50% 0,transparent 0 27px,var(--c,var(--plum)) 28px) 0 0/56px 30px repeat-x;
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:96px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--green) var(--grain);color:var(--ink);font:17px/1.65 var(--sans);overflow-x:clip}
+img{max-width:100%;display:block}
+a{color:inherit}
+::selection{background:var(--gold);color:var(--ink-dark)}
+h1,h2,h3{font-family:var(--serif);font-weight:560;font-variation-settings:"SOFT" 100,"WONK" 0;line-height:1.06;margin:0 0 .5em;color:var(--cream);letter-spacing:-.012em;text-wrap:balance}
+h1{font-size:clamp(40px,7.4vw,70px);font-weight:520;font-optical-sizing:auto;letter-spacing:-.02em}
+h2{font-size:clamp(31px,5vw,50px)}
+h3{font-size:clamp(22px,2.6vw,26px);line-height:1.2;font-weight:600}
+p{margin:0 0 1em;max-width:62ch;text-wrap:pretty}
+em{font-family:var(--serif);font-style:italic}
+.band{position:relative;padding-block:clamp(56px,8vw,112px);padding-left:max(5vw,18px,env(safe-area-inset-left,0px));padding-right:max(5vw,18px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1160px;margin-inline:auto;position:relative}
+.cream{background:var(--cream) var(--grain);color:var(--ink-dark)}
+.cream h2,.cream h3{color:#163b2d}
+.plum{background:var(--plum) var(--grain)}
+.deep{background:var(--deep) var(--grain)}
+.lead{font-size:clamp(18px,2.2vw,21.5px);line-height:1.55;color:var(--muted)}
+.cream .lead{color:var(--muted-dark)}
+
+/* curtain swag along the top of plum bands */
+.plum,.cta{padding-top:clamp(80px,10vw,132px)}
+.plum::before,.cta::before{content:"";position:absolute;left:0;right:0;top:0;height:30px;background:var(--swag);--c:#1d0819;filter:drop-shadow(0 4px 4px rgba(0,0,0,.35));pointer-events:none}
+.plum::after,.cta::after{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:linear-gradient(var(--brass),var(--gold));pointer-events:none}
+
+/* buttons: warm brass, like a dressing-room fixture */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5em;min-height:54px;padding:14px 28px;border-radius:999px;font:650 17px/1.2 var(--sans);text-decoration:none;border:1.5px solid var(--gold);transition:background .2s,box-shadow .2s,color .2s}
+.btn.gold{background:linear-gradient(180deg,var(--gold2),var(--gold) 55%,#d9a24a);color:#221b12;border-color:#d9a24a;box-shadow:0 1px 0 rgba(255,255,255,.5) inset,0 8px 22px -8px rgba(232,184,96,.7)}
+.btn.gold:hover{box-shadow:0 1px 0 rgba(255,255,255,.5) inset,0 10px 30px -6px rgba(255,210,130,.9)}
+.btn.line{color:var(--cream);background:rgba(15,42,32,.25)}
+.btn.line:hover{background:rgba(232,184,96,.14)}
+.cream .btn.line{color:#163b2d;border-color:#163b2d;background:transparent}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--gold2);outline-offset:3px}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:10px}
+.arrow::after{content:none}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(10,29,22,.9);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(232,184,96,.25),0 10px 30px -20px #000}
+.bar{display:flex;align-items:center;gap:16px;max-width:1240px;margin-inline:auto;padding:10px max(4vw,16px)}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;flex:none}
+.brand img{width:62px;height:auto;mix-blend-mode:screen}
+.brand span{font:600 19px/1.05 var(--serif);font-variation-settings:"SOFT" 100;color:var(--cream)}
+.brand small{display:block;font:italic 500 13px/1.35 var(--serif);color:var(--gold);letter-spacing:0;margin-top:2px}
+nav{display:flex;gap:2px;margin-left:auto;align-items:center}
+nav a{text-decoration:none;padding:10px 14px;border-radius:999px;font-weight:500;color:var(--muted);white-space:nowrap;position:relative}
+nav a:hover{color:var(--cream)}
+nav a[aria-current=page]{color:var(--gold2)}
+nav a[aria-current=page]::after{content:"";position:absolute;left:50%;bottom:3px;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:var(--gold2);box-shadow:0 0 8px 2px rgba(255,210,130,.7)}
+nav a.join{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#221b12;font-weight:650;padding:10px 20px;margin-left:8px}
+@media(max-width:820px){
+  .bar{flex-wrap:wrap;gap:4px 12px;padding-bottom:4px}
+  .brand{gap:8px}
+  .brand img{width:38px}
+  .brand span{font-size:15px}
+  .brand small{font-size:12px}
+  .mjoin{padding:8px 16px}
+  nav{order:3;width:100%;margin:0 -8px;overflow-x:auto;scrollbar-width:none}
+  nav::-webkit-scrollbar{display:none}
+  nav a{padding:10px 12px;font-size:16px}
+  .mjoin{margin-left:auto}
+  nav a.join{display:none}
+}
+@media(min-width:821px){.bar .mjoin{display:none}}
+.mjoin{background:linear-gradient(180deg,var(--gold2),var(--gold));color:#221b12;font-weight:650;text-decoration:none;padding:9px 20px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
+
+/* pages */
+main>section[data-page]{display:none}
+main>section[data-page].on{display:block}
+
+/* hero: the dressing-room wall, lit from the mirror */
+.hero{position:relative;overflow:hidden;background:
+  radial-gradient(ellipse 55% 65% at 74% 42%,rgba(255,200,110,.2),transparent 70%),
+  radial-gradient(ellipse 80% 50% at 10% 110%,rgba(67,24,61,.55),transparent 70%),
+  var(--grain),
+  linear-gradient(180deg,var(--deep),var(--green) 70%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:center}
+.by{font:italic 500 clamp(17px,1.9vw,19px)/1.4 var(--serif);color:var(--gold);margin-bottom:16px}
+.hero h1{margin-bottom:.4em}
+.hero .lead{margin-bottom:30px;color:#ddd2b9}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.mirror{max-width:380px;margin:12px auto 22px;width:100%;padding:22px}}
+
+/* the vanity mirror */
+.mirror{position:relative;padding:30px;border-radius:34px;background:
+  linear-gradient(160deg,#5c2654,var(--plum) 45%,var(--plum2));
+  box-shadow:0 40px 80px -20px rgba(0,0,0,.7),0 0 0 1.5px var(--brass),inset 0 0 0 6px rgba(0,0,0,.18),inset 0 2px 0 rgba(255,255,255,.12)}
+.mirror .glass{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:4/4.4;background:#0a0a0a;box-shadow:0 0 0 3px #1c0a1a,0 0 0 4.5px rgba(232,184,96,.55)}
+.mirror .glass img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.mirror .glass::after{content:"";position:absolute;inset:0;background:linear-gradient(122deg,rgba(255,255,255,.16),transparent 34%),radial-gradient(ellipse at 50% 120%,rgba(255,190,110,.18),transparent 60%)}
+.bulbs{position:absolute;inset:0;pointer-events:none}
+.bulb{position:absolute;width:17px;height:17px;margin:-8.5px 0 0 -8.5px;border-radius:50%;background:radial-gradient(circle at 40% 35%,#fffdf6,#ffe7b0 42%,#eaa54a 82%);box-shadow:0 0 12px 4px rgba(255,214,130,.6),0 0 40px 12px rgba(255,190,90,.25)}
+.sign{position:absolute;left:50%;bottom:-18px;transform:translateX(-50%) rotate(-1.5deg);background:var(--cream);color:#163b2d;font:italic 600 16px/1 var(--serif);padding:11px 18px;border-radius:6px;white-space:nowrap;box-shadow:0 8px 20px rgba(0,0,0,.45)}
+.sign i{display:inline-block;width:9px;height:9px;border-radius:50%;background:#c43a2b;margin-right:9px;vertical-align:1px;box-shadow:0 0 8px 1px #ef5a45}
+@media (prefers-reduced-motion:no-preference){
+  /* on load the mirror lights up bulb by bulb, then gently flickers */
+  .bulb{animation:lightup .45s calc(var(--i,0) * 80ms + .2s) both,flick 6s calc(var(--i,0) * 370ms + 2s) ease-in-out infinite}
+  @keyframes lightup{from{opacity:0;box-shadow:none;filter:brightness(.4)}}
+  @keyframes flick{0%,100%{opacity:1}47%{opacity:1}49%{opacity:.7}51%{opacity:1}}
+  .sign i{animation:onair 2.4s ease-in-out infinite}
+  @keyframes onair{50%{opacity:.45}}
+}
+
+/* practice / share / grow */
+.rhythm{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,40px);margin-top:44px}
+.rhythm div{padding:26px 0 0;border-top:2px solid #163b2d;position:relative}
+.rhythm div::before{content:"";position:absolute;top:-7px;left:0;width:12px;height:12px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 3px var(--cream),0 0 14px 3px rgba(232,184,96,.8)}
+.rhythm b{display:block;font:italic 500 clamp(30px,3.8vw,40px)/1.05 var(--serif);font-variation-settings:"SOFT" 100,"WONK" 1;color:#163b2d;margin-bottom:10px}
+.rhythm p{margin:0;color:#3f382b}
+@media(max-width:700px){.rhythm{grid-template-columns:1fr;gap:30px}}
+
+/* two column */
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,6vw,88px);align-items:start}
+@media(max-width:820px){.split{grid-template-columns:1fr}}
+.list{list-style:none;padding:0;margin:0}
+.list li{position:relative;padding:13px 0 13px 32px;border-bottom:1px solid rgba(243,234,214,.12)}
+.list li:last-child{border-bottom:0}
+.list li::before{content:"";position:absolute;left:4px;top:23px;width:10px;height:10px;border-radius:50%;background:radial-gradient(circle at 40% 35%,#fffdf6,var(--gold) 60%);box-shadow:0 0 10px 2px rgba(255,200,110,.6)}
+.list b{color:var(--gold2);font-weight:650}
+.cream .list li{border-color:rgba(22,59,45,.16)}
+.cream .list li::before{background:#163b2d;box-shadow:none}
+.cream .list b{color:#163b2d}
+.callout{position:relative;margin:30px 0;padding:22px 24px 22px 26px;border-radius:4px 18px 18px 4px;background:rgba(232,184,96,.08);border-left:3px solid var(--gold);font:italic 500 clamp(21px,2.5vw,25px)/1.38 var(--serif);font-variation-settings:"SOFT" 100;color:var(--gold2)}
+.cream .callout{color:#163b2d;background:rgba(22,59,45,.06);border-color:#163b2d}
+
+/* Season 1 card: a programme page */
+.offers{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;margin-top:34px}
+@media(max-width:760px){.offers{grid-template-columns:1fr}}
+.offer{background:var(--cream) var(--grain);color:var(--ink-dark);border-radius:6px;padding:clamp(26px,3.4vw,40px);display:flex;flex-direction:column;gap:6px;box-shadow:0 30px 60px -24px rgba(0,0,0,.6);outline:1px solid rgba(185,133,58,.6);outline-offset:-10px}
+.offer h3{color:#163b2d}
+.price{font:500 clamp(48px,7vw,68px)/1 var(--serif);font-variation-settings:"SOFT" 100;color:var(--gold2);margin:6px 0 6px;letter-spacing:-.02em}
+.offer .price{color:#163b2d}
+.price small{font:500 17px/1.3 var(--sans);color:var(--muted);margin-left:8px;letter-spacing:0}
+.offer .price small{color:var(--muted-dark)}
+.offer p{color:#3f382b}
+.offer .btns{margin-top:auto;padding-top:12px}
+
+/* soundcheck facts */
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:38px 0 32px;border-block:1px solid rgba(232,184,96,.4)}
+.facts div{padding:20px 16px 20px 0}
+.facts div+div{padding-left:20px;border-left:1px solid rgba(232,184,96,.25)}
+.facts b{display:block;font:500 clamp(30px,4.2vw,44px)/1.05 var(--serif);font-variation-settings:"SOFT" 100;color:var(--gold2);text-shadow:0 0 24px rgba(255,200,110,.35)}
+.facts span{color:var(--muted);font-size:15.5px}
+@media(max-width:700px){.facts{grid-template-columns:1fr 1fr}.facts div:nth-child(3){padding-left:0;border-left:0}.facts div:nth-child(n+3){border-top:1px solid rgba(232,184,96,.25)}}
+
+/* the dates: a ticket stub */
+.start{--n:radial-gradient(circle at 0 50%,transparent 11px,#000 12px) left/51% 100% no-repeat,radial-gradient(circle at 100% 50%,transparent 11px,#000 12px) right/51% 100% no-repeat;
+  display:inline-grid;gap:8px;background:var(--cream) var(--grain);color:var(--ink-dark);border-radius:10px;padding:20px 34px;margin-bottom:28px;
+  -webkit-mask:var(--n);mask:var(--n);box-shadow:none;position:relative}
+.start::before{content:"";position:absolute;inset:8px 18px;border:1px dashed rgba(22,59,45,.35);border-radius:6px;pointer-events:none}
+.start b{color:#163b2d;font-family:var(--serif);font-weight:600;font-size:1.06em}
+.start span{color:var(--muted-dark)}
+.start p{margin:0;display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline}
+@media(max-width:600px){.start{padding:18px 26px;display:grid}}
+
+/* season timeline: nine dressing-room bulbs */
+.arc{display:grid;grid-template-columns:repeat(8,minmax(0,1fr)) minmax(0,1.9fr);gap:8px;margin:34px 0 18px}
+.arc span{height:50px;border-radius:999px;display:flex;align-items:center;justify-content:center;font:600 17px var(--serif)}
+.arc .o{background:#dbe7d9;color:#163b2d;box-shadow:inset 0 0 0 1.5px #a9c2ab}
+.arc .s{background:#163b2d;color:var(--cream)}
+.arc .sh{background:radial-gradient(circle at 50% 30%,var(--gold2),var(--gold) 60%,#d9a24a);color:#221b12;font-style:italic;box-shadow:0 0 22px 2px rgba(232,184,96,.75)}
+.arc-key{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.arc-key h3{font-size:22px;display:flex;align-items:center;gap:10px}
+.arc-key h3 i{width:16px;height:16px;border-radius:50%;flex:none}
+.arc-key p{color:#3f382b;font-size:16.5px}
+@media(max-width:700px){.arc{gap:4px}.arc span{height:42px;font-size:14px}.arc .sh{font-size:12.5px;font-style:normal}.arc-key{grid-template-columns:1fr;gap:6px}}
+
+/* step lists: numbered bulbs */
+.session{counter-reset:s;list-style:none;padding:0;margin:26px 0 0;display:grid;gap:0}
+.session li{counter-increment:s;display:grid;grid-template-columns:54px minmax(0,1fr);gap:18px;padding:20px 0;border-bottom:1px solid rgba(243,234,214,.12)}
+.session li:last-child{border-bottom:0}
+.session li::before{content:counter(s);width:46px;height:46px;border-radius:50%;display:flex;align-items:center;justify-content:center;font:600 20px var(--serif);color:#221b12;background:radial-gradient(circle at 40% 32%,#fffdf6,var(--gold2) 35%,var(--gold) 75%);box-shadow:0 0 18px 2px rgba(255,200,110,.45)}
+.session b{display:block;font:600 20px/1.3 var(--serif);font-variation-settings:"SOFT" 100;color:var(--cream);margin-bottom:4px}
+.session span{color:var(--muted)}
+.tag{display:block;font:italic 500 18px/1.4 var(--serif);color:var(--gold);margin-bottom:12px}
+
+.cta{text-align:center;background:radial-gradient(ellipse 70% 90% at 50% 105%,rgba(255,200,110,.24),transparent 70%),var(--grain),var(--plum)}
+.cta h2{font-size:clamp(34px,5.6vw,58px)}
+.cta p{margin-inline:auto}
+.cta .btns{justify-content:center}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(30px,6vw,88px);align-items:start}
+.portrait{border-radius:200px 200px 16px 16px;overflow:hidden;padding:10px;background:linear-gradient(160deg,#5c2654,var(--plum2));box-shadow:0 30px 60px -20px rgba(0,0,0,.7),0 0 0 1.5px var(--brass)}
+.portrait img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border-radius:190px 190px 8px 8px}
+@media(max-width:820px){.about-grid{grid-template-columns:1fr}.portrait{max-width:360px}}
+.threads{display:inline-flex;align-items:center;gap:10px;font-weight:600;text-decoration:none;color:var(--gold2);padding:10px 0;min-height:44px}
+.threads svg{width:22px;height:22px;fill:currentColor}
+.threads:hover{text-decoration:underline;text-underline-offset:4px}
+
+/* welcome dates */
+.dates{list-style:none;padding:0;margin:22px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.dates li{background:var(--cream) var(--grain);border-radius:8px;padding:14px 16px;position:relative;box-shadow:0 14px 30px -18px #000}
+.dates li::after{content:"";position:absolute;inset:5px;border:1px dashed rgba(22,59,45,.3);border-radius:5px;pointer-events:none}
+.dates b{display:block;color:#163b2d;font:600 20px/1.2 var(--serif)}
+.dates span{color:var(--muted-dark);font-size:15px}
+.dates li.show{background:radial-gradient(circle at 50% 20%,var(--gold2),var(--gold) 70%);box-shadow:0 0 26px 2px rgba(232,184,96,.5)}
+.dates li.show b,.dates li.show span{color:#221b12}
+.soon{color:var(--muted);font-style:italic;font-family:var(--serif)}
+.agree{font-size:15px;color:var(--muted);margin:14px 0 0}
+.agree a{color:var(--gold2);text-underline-offset:3px}
+.cta .agree{margin-inline:auto}
+
+/* policies */
+.pol h2{font-size:clamp(25px,3.4vw,33px);margin-top:1.9em;padding-top:1em;border-top:1px solid rgba(232,184,96,.25);max-width:760px}
+.pol h2:first-child{margin-top:0;padding-top:0;border-top:0}
+.pol .list{max-width:760px}
+
+footer{background:var(--deep) var(--grain);text-align:center}
+footer::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+footer img{width:min(360px,82%);margin:0 auto 22px;mix-blend-mode:screen}
+footer nav{justify-content:center;flex-wrap:wrap;margin:0 0 14px;overflow:visible;width:auto}
+footer nav a[aria-current]::after{content:none}
+footer p{margin:6px auto;color:var(--muted);font-size:15px}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="bar">
+    <a class="brand" href="#home" aria-label="The Green Room Frequency, home">
+      <img src="img/lotus.jpg" alt="">
+      <span>The Green Room Frequency<small>by elevateHERvoice studios</small></span>
+    </a>
+    <a class="mjoin" href="#soundcheck">Join</a>
+    <nav id="nav" aria-label="Pages">
+      <a href="#home">Home</a>
+      <a href="#soundcheck">Soundcheck</a>
+      <a href="#about">About</a>
+      <a class="join" href="#soundcheck">Join Soundcheck</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ HOME ============ -->
+<section data-page="home">
+  <div class="hero band">
+    <div class="wrap">
+      <div>
+        <p class="by">A virtual singing community by elevateHERvoice studios</p>
+        <h1>Practice all week. Come sing in front of people. Grow together.</h1>
+        <p class="lead">The Green Room Frequency is a weekly room on Zoom where singers perform for each other, get real notes, and get braver every week. It's a room where you can be honest about where your voice is right now.</p>
+        <div class="btns">
+          <a class="btn gold" href="#soundcheck">See Soundcheck, Season 1</a>
+        </div>
+      </div>
+      <div class="mirror" aria-hidden="true">
+        <div class="glass"><img src="img/moon.jpg" alt=""></div>
+        <div class="bulbs" id="bulbs"></div>
+        <div class="sign"><i></i>You're on in five</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="cream band">
+    <div class="wrap">
+      <h2>The green room is where you get ready to be brave.</h2>
+      <p class="lead">It's the room right before the stage. Your nerves are in there with you, and so are people who want you to walk out and shine. That's what this is, every week.</p>
+      <div class="rhythm">
+        <div><b>Practice</b><p>All week, on your own time. Live with your song.</p></div>
+        <div><b>Share</b><p>Once a week on Zoom, you sing a verse and chorus for the group, even when it feels scary.</p></div>
+        <div><b>Grow</b><p>You get notes from Leesh and guest teachers, and you come back next week a little stronger.</p></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="band">
+    <div class="wrap split">
+      <div>
+        <h2>Who it's for</h2>
+        <p class="lead">Adults who love to sing and are ready to take it seriously. You might have been singing for years. You might mostly sing in the car. Skill level doesn't matter here. Mindset does.</p>
+        <p>Open to everyone: men, women, any race, any background.</p>
+      </div>
+      <div>
+        <ul class="list">
+          <li>You want to grow as a singer, and you're ready to do the work.</li>
+          <li>You want to get comfortable singing in front of people every week.</li>
+          <li>You also want to sing for yourself, in a way that heals your inner child and your soul.</li>
+          <li>You're willing to show up and share even when it feels scary.</li>
+        </ul>
+        <p class="callout">This isn't a casual drop-in. It's a committed room with limited spots, for people ready to show up for themselves.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="plum band">
+    <div class="wrap">
+      <h2>Season 1 is open</h2>
+      <div class="offers" style="grid-template-columns:minmax(0,1fr);max-width:620px">
+        <div class="offer">
+          <h3>Soundcheck, Season 1</h3>
+          <div class="price">$111<small>8 weeks + a live showcase</small></div>
+          <p>Weekly group sessions on Zoom with only 8 spots. Sing every week, then perform your song for friends and family at the end.</p>
+          <div class="btns"><a class="btn gold arrow" href="#soundcheck">See the season</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="band deep">
+    <div class="wrap about-grid">
+      <div class="portrait" style="max-width:300px"><img src="img/leesh.jpg" alt="Portrait of Leesh"></div>
+      <div>
+        <h2>Hi, I'm Leesh.</h2>
+        <p class="lead">I'm a mom of three with a day job. I'm still critical of my own voice, and I still sing anyway, because music is how I process and heal. I started this room because singers need that Saturday feeling again.</p>
+        <div class="btns"><a class="btn line arrow" href="#about">Read my story</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SOUNDCHECK ============ -->
+<section data-page="soundcheck">
+  <div class="hero band">
+    <div class="wrap" style="display:block">
+      <p class="by">The Green Room Frequency presents</p>
+      <h1>Soundcheck, Season 1</h1>
+      <p class="lead">Eight weeks of singing in front of people on Zoom, and then a live showcase. It's a small group, and you'll be heard every week.</p>
+      <div class="facts">
+        <div><b>8 weeks</b><span>on Zoom</span></div>
+        <div><b>1 showcase</b><span>live, friends and family welcome</span></div>
+        <div><b>8 spots</b><span>only, so you will be heard</span></div>
+        <div><b>$111</b><span>for the season</span></div>
+      </div>
+      <div class="start" id="start">
+        <p><span>Season 1 starts:</span> <b id="start-date">date announced soon</b></p>
+        <p><span>Sign-ups close:</span> <b>January 31, 2027</b></p>
+        <p><span>Showcase:</span> <b>the week of March 29, 2027 (time TBD)</b></p>
+      </div>
+      <div class="btns">
+        <a class="btn gold" id="join-top" href="https://book.stripe.com/fZuaER2u0aaDgln0n28k802" target="_blank" rel="noopener">Join Soundcheck for $111</a>
+        <a class="btn line" href="#week">What a week looks like</a>
+      </div>
+      <p class="agree">By joining, you agree to the <a href="#policies">Soundcheck policies</a>.</p>
+    </div>
+  </div>
+
+  <div class="cream band">
+    <div class="wrap">
+      <h2>How the season builds</h2>
+      <p class="lead">You start by getting comfortable being heard. Then you pick one song to grow with. Then you sing it live.</p>
+      <div class="arc" aria-label="Weeks 1 to 8, then the showcase">
+        <span class="o">1</span><span class="o">2</span><span class="o">3</span><span class="o">4</span>
+        <span class="s">5</span><span class="s">6</span><span class="s">7</span><span class="s">8</span>
+        <span class="sh">Showcase</span>
+      </div>
+      <div class="arc-key">
+        <div><h3><i style="background:#cfe0d3;border:1px solid #9bb8a3"></i>Open weeks</h3><p>Sing whatever you want. Get used to being heard, and get used to the room.</p></div>
+        <div><h3><i style="background:#173a2c"></i>Your song</h3><p>Near the end, you choose one song to grow with and bring it back each week.</p></div>
+        <div><h3><i style="background:var(--gold)"></i>The showcase</h3><p>Everyone performs their song live on Zoom. Friends and family can come watch. This is what you've been building toward.</p></div>
+      </div>
+      <p style="font-size:14.5px;color:#6a614e;margin-top:14px">The exact week you switch to your song can shift with the group.</p>
+    </div>
+  </div>
+
+  <div class="band" id="week">
+    <div class="wrap split">
+      <div>
+        <h2>A Soundcheck week</h2>
+        <p class="lead">We meet once a week on Zoom for about 90 minutes.</p>
+        <p>Class is on Tuesdays, starting between 4:30 and 6 PM Pacific time. Members pick the exact start time in a poll in our Telegram group.</p>
+        <p>If you miss a session, the recording goes to the group so you can catch up.</p>
+      </div>
+      <div>
+        <ol class="session">
+          <li><div><b>Everyone gets a turn</b><span>You sing a verse and a chorus. No one sits out, and no one gets skipped.</span></div></li>
+          <li><div><b>You get notes</b><span>Notes come from Leesh, and from the guest teacher on weeks when one joins us.</span></div></li>
+          <li><div><b>Some weeks, a guest teacher</b><span>A guest comes in to teach one skill you can take home and practice.</span></div></li>
+          <li><div><b>Leesh holds the room</b><span>She hosts and keeps the space, so the floor stays yours.</span></div></li>
+        </ol>
+      </div>
+    </div>
+  </div>
+
+  <div class="band deep">
+    <div class="wrap split">
+      <div>
+        <span class="tag">What to expect</span>
+        <h2>Between sessions</h2>
+        <p class="lead">The practice happens all week, and you won't be doing it alone. These pieces are still being set up, so details may change before the season starts.</p>
+      </div>
+      <ul class="list">
+        <li><b>A private Telegram group</b> where the group stays connected between sessions.</li>
+        <li><b>Green Room Studio</b>, our practice app, with your progress playlist, a practice journal, your song list and the guide, all in one place.</li>
+        <li><b>The guidebook</b> so you know how to practice, take care of your voice and get the most out of the season.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="cream band">
+    <div class="wrap split">
+      <div>
+        <h2>Is this for you?</h2>
+        <p class="lead">This is a committed space with limited spots. We'd love to have you, and we're asking you to mean it.</p>
+      </div>
+      <ul class="list">
+        <li>You can show up every week for 8 weeks, and you'll catch up on the recording if life happens.</li>
+        <li>You'll sing in front of the group even when your nerves say not today.</li>
+        <li>You'll practice between sessions.</li>
+        <li>You'll take notes with an open heart, and you'll cheer for everyone else just as hard.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="band cta">
+    <div class="wrap">
+      <h2>Take one of the 8 spots.</h2>
+      <p class="lead">$111 for 8 weeks plus the showcase. You'll pay securely on Stripe.</p>
+      <div class="btns"><a class="btn gold" href="https://book.stripe.com/fZuaER2u0aaDgln0n28k802" target="_blank" rel="noopener">Join Soundcheck</a></div>
+      <p class="agree">By joining, you agree to the <a href="#policies">Soundcheck policies</a>.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WELCOME (after payment, not in the menu) ============ -->
+<section data-page="welcome">
+  <div class="hero band">
+    <div class="wrap" style="display:block">
+      <p class="by">Soundcheck, Season 1</p>
+      <h1>You're in. Welcome to the room.</h1>
+      <p class="lead">If you just paid, you're officially part of Soundcheck. Thank you for saying yes to your voice. Here's everything you need before we start the week of February 8.</p>
+    </div>
+  </div>
+
+  <div class="band">
+    <div class="wrap">
+      <ol class="session">
+        <li><div><b>Join the Telegram group</b><span>This is where we stay connected all week. Class links, recordings and updates all go here.</span>
+          <div class="btns" id="tg-box" style="margin-top:12px"></div></div></li>
+        <li><div><b>Vote on the class time</b><span>Class is on Tuesdays, starting between 4:30 and 6 PM Pacific time. The poll in the Telegram group picks the exact start time.</span></div></li>
+        <li><div><b>Get Green Room Studio</b><span>Our practice app, with your progress playlist, a practice journal, your song list and the guide.</span>
+          <div class="btns" id="app-box" style="margin-top:12px"></div></div></li>
+        <li><div><b>Record your first take</b><span>Pick a song you love singing. Sing it, record it, and keep it, even if you hate it. That's take one of your progress playlist.</span></div></li>
+      </ol>
+    </div>
+  </div>
+
+  <div class="band deep" id="dates">
+    <div class="wrap">
+      <h2>Save the dates</h2>
+      <p class="lead" id="time-line"></p>
+      <ul class="dates" id="date-list"></ul>
+      <div class="btns" id="cal-box" style="margin-top:22px"></div>
+      <p style="font-size:15px;color:var(--muted);margin-top:14px">Miss a class? The recording goes in the Telegram group so you can catch up.</p>
+    </div>
+  </div>
+
+  <div class="band cta">
+    <div class="wrap">
+      <h2>See you in the green room.</h2>
+      <p class="lead">Got a question before we start? Message Leesh in the Telegram group.</p>
+      <p class="agree">All sales are final. There are no refunds once you've paid. Read the <a href="#policies">Soundcheck policies</a>.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ POLICIES ============ -->
+<section data-page="policies">
+  <div class="hero band">
+    <div class="wrap" style="display:block">
+      <p class="by">The Green Room Frequency</p>
+      <h1>Soundcheck policies</h1>
+      <p class="lead">These cover Soundcheck, Season 1, and every season after it. When you join, you're agreeing to these.</p>
+    </div>
+  </div>
+  <div class="band pol">
+    <div class="wrap">
+      <h2>Payment and schedule</h2>
+      <ul class="list">
+        <li>$111 covers the whole season: 8 weekly classes on Zoom, the showcase, and everything that comes with it.</li>
+        <li>All sales are final. There are no refunds once you've paid.</li>
+        <li>Your spot is yours. You can't hand it off or sell it to someone else.</li>
+        <li>If I have to move a class, I'll tell you in the Telegram group as early as I can. The moved class still counts as part of your season.</li>
+      </ul>
+      <h2>Missed classes</h2>
+      <ul class="list">
+        <li>Life happens. If you miss a class, the recording goes in the Telegram group so you can catch up.</li>
+        <li>Missed classes aren't redone live.</li>
+        <li>If you know you'll miss a week, let me know in the group.</li>
+      </ul>
+      <h2>Recordings and your privacy</h2>
+      <ul class="list">
+        <li>Classes are recorded on Zoom so anyone who misses can catch up.</li>
+        <li>Recordings are for members only. Don't download, screen record, share or post them anywhere.</li>
+        <li>I won't post any clip of you without asking you first. If I ever share clips, it's only on social media to help the community grow, and only with permission from everyone in the clip.</li>
+        <li>Friends and family can watch the showcase. Same rule: nothing of you gets posted without your OK.</li>
+        <li>What people share in class stays in class. That goes for their voices, their stories and their mistakes.</li>
+      </ul>
+      <h2>Community rules</h2>
+      <ul class="list">
+        <li>This is a committed room. Show up, sing every week, and practice in between. If you're joining this and not taking it seriously, it's not for you.</li>
+        <li>You must be 18 or older to join.</li>
+        <li>This room is open to everybody. Hateful, rude or disrespectful comments aren't allowed, in class or in Telegram.</li>
+        <li>Notes come from me and the guest teachers. Your job is to cheer everybody on, not critique them.</li>
+        <li>The Telegram group is for paying members only. Don't add people or share the invite link.</li>
+        <li>If someone breaks these rules, I can remove them from class and the group.</li>
+      </ul>
+      <h2>The practice app, guidebook and class materials</h2>
+      <ul class="list">
+        <li>The practice app, the guidebook, class recordings and anything else I give you are for your own personal use while you're a member.</li>
+        <li>Don't share your app link, the guidebook or recordings with anyone outside the group.</li>
+        <li>Don't copy, rebuild, resell or pass off the app, the guidebook or class content as your own.</li>
+        <li>The takes you record in the app stay on your phone. I can't see them unless you send them to me or post them in the group. Your voice and your recordings are yours.</li>
+        <li>Everything else belongs to ElevateHER Voice Studios. &copy; 2027 ElevateHER Voice Studios. All rights reserved.</li>
+      </ul>
+      <h2>Taking care of your voice</h2>
+      <ul class="list">
+        <li>I'm a facilitator, not a trained vocal coach, and I'm not a doctor. Guest teachers share what they know. Nothing in class is medical advice.</li>
+        <li>Sing within what feels okay for your body. If something hurts, stop and rest.</li>
+        <li>If you have pain, hoarseness that won't go away, or a voice condition, check with a doctor or voice specialist.</li>
+        <li>You're responsible for how you use your voice in and out of class.</li>
+      </ul>
+      <h2>What I can't promise</h2>
+      <ul class="list">
+        <li>I can't promise a certain result. What you get out of this comes from showing up and doing the work.</li>
+      </ul>
+      <h2>If anything changes</h2>
+      <ul class="list">
+        <li>If these policies change, I'll post it in the Telegram group before it takes effect.</li>
+        <li>Questions? Message me in the group.</li>
+      </ul>
+      <div class="btns" style="margin-top:32px"><a class="btn gold" href="#soundcheck">Back to Soundcheck</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section data-page="about">
+  <div class="band hero">
+    <div class="wrap about-grid">
+      <div class="portrait"><img src="img/leesh.jpg" alt="Portrait of Leesh"></div>
+      <div>
+        <p class="by">About</p>
+        <h1>Hi, I'm Leesh.</h1>
+        <p>As a teen, I was in artist development programs for singers. I practiced all week so I could perform on Saturday and show what I could do. The dream for all of us back then was to get a record deal and become famous doing what we loved.</p>
+        <p>I wasn't the strongest vocalist in the room or the best dancer. But when I performed, people felt it.</p>
+        <p>Then I stepped away from singing for years. Now I'm a mom of three with a day job. I'm still critical of my own voice, and I still sing anyway, because music is how I process and heal.</p>
+        <p>I started The Green Room Frequency because singers need that Saturday feeling again: a room to practice for all week, then come share and grow together with people who get it. I hold the room, I share what I've learned, and I bring in teachers who know their stuff.</p>
+        <p class="callout">Technique can be learned. What can't be faked is meaning it.</p>
+        <p>This time it's not about a record deal. It's about singing for you.</p>
+        <a class="threads" href="https://www.threads.net/@the.girlinthesong" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.2 22h-.01c-3 0-5.3-1-6.86-2.96C3.95 17.3 3.24 14.87 3.2 12v-.02c.03-2.88.74-5.3 2.13-7.03C6.9 2.98 9.2 2 12.2 2h.01c2.3.02 4.22.6 5.7 1.75 1.4 1.08 2.38 2.62 2.92 4.57l-1.72.48c-.93-3.3-3.28-4.99-6.98-5.01-2.44.02-4.29.79-5.49 2.28-1.12 1.4-1.7 3.42-1.73 6 .02 2.6.6 4.61 1.73 6 1.2 1.5 3.05 2.27 5.49 2.28 2.2-.01 3.66-.53 4.87-1.72 1.38-1.36 1.36-3.03.92-4.05-.26-.6-.73-1.1-1.37-1.48-.16 1.14-.52 2.06-1.08 2.75-.75.93-1.81 1.44-3.15 1.51-1.02.06-2-.18-2.76-.68-.9-.6-1.42-1.5-1.48-2.55-.06-1.02.35-1.96 1.14-2.64.76-.65 1.82-1.02 3.07-1.1.92-.05 1.78-.01 2.57.12-.1-.6-.31-1.08-.62-1.42-.43-.5-1.1-.75-1.98-.75h-.03c-.7 0-1.66.2-2.27 1.11L8.06 8.6c.82-1.22 2.16-1.9 3.77-1.9h.04c2.7.02 4.3 1.67 4.46 4.55.09.04.18.08.27.13 1.27.6 2.2 1.5 2.69 2.62.68 1.55.74 4.08-1.32 6.1-1.58 1.54-3.49 2.24-6.2 2.26z"/></svg>
+          Follow me on Threads: @the.girlinthesong
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="band cream">
+    <div class="wrap split">
+      <div><h2>Come sing with us.</h2><p class="lead">Season 1 of Soundcheck has 8 spots.</p></div>
+      <div class="btns" style="align-self:center"><a class="btn gold" href="#soundcheck">See Soundcheck</a></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="band">
+  <img src="img/emblem.jpg" alt="elevateHERvoice studios">
+  <nav aria-label="Footer">
+    <a href="#home">Home</a><a href="#soundcheck">Soundcheck</a><a href="#about">About Leesh</a><a href="#policies">Policies</a>
+    <a href="https://www.threads.net/@the.girlinthesong" target="_blank" rel="noopener">Threads</a>
+    <a href="https://elevatehervoice.github.io" target="_blank" rel="noopener">ElevateHER Voice Studios ↗</a>
+  </nav>
+  <p>The Green Room Frequency is a community by <a href="https://elevatehervoice.github.io" target="_blank" rel="noopener" style="color:var(--gold2)">ElevateHER Voice Studios</a>. Everyone is welcome.</p>
+</footer>
+
+<script>
+{
+  /* ---- Leesh: put the Season 1 start date between the quotes, e.g. "Tuesday, February 3, 2027" ---- */
+  const START_DATE = "the week of February 8, 2027";
+
+  if (START_DATE) document.getElementById('start-date').textContent = START_DATE;
+
+  /* ---- Leesh: welcome page settings (the page at #welcome) ----
+     TELEGRAM_LINK: the group's invite link, e.g. "https://t.me/+abc123"
+     APP_LINK: the Green Room Studio link once it's ready
+     CLASS_TIME: start time in Pacific time once the poll is done, 24-hour, e.g. "17:00" for 5 PM */
+  const TELEGRAM_LINK = "https://t.me/+CHF3-gazy0U2YTk5";
+  const APP_LINK = "";
+  const CLASS_TIME = "";
+  const CLASS_MINUTES = 90;
+  const CLASS_DATES = ["2027-02-09","2027-02-16","2027-02-23","2027-03-02","2027-03-09","2027-03-16","2027-03-23","2027-03-30"];
+  const SHOWCASE = "Week of March 29";
+
+  const ok = u => /^https:\/\//.test(u);
+  const $ = id => document.getElementById(id);
+  const btn = (href, label) => { const a = document.createElement('a'); a.className = 'btn gold arrow'; a.href = href; a.target = '_blank'; a.rel = 'noopener'; a.textContent = label; return a; };
+  const soon = text => { const p = document.createElement('p'); p.className = 'soon'; p.style.margin = '0'; p.textContent = text; return p; };
+  $('tg-box').append(ok(TELEGRAM_LINK) ? btn(TELEGRAM_LINK, 'Join the Telegram group') : soon('Leesh will send you the invite link.'));
+  $('app-box').append(ok(APP_LINK) ? btn(APP_LINK, 'Open Green Room Studio') : soon('Your link comes in the Telegram group before the first class.'));
+
+  const day = s => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d); };
+  const fmt = s => day(s).toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' });
+  let timeText = 'Exact time picked in the Telegram poll';
+  if (/^\d{1,2}:\d{2}$/.test(CLASS_TIME)) {
+    const [h, mi] = CLASS_TIME.split(':').map(Number);
+    const t = (hh) => { const x = ((hh % 24) + 24) % 24; return `${x % 12 || 12}:${String(mi).padStart(2, '0')} ${x < 12 ? 'AM' : 'PM'}`; };
+    timeText = `${t(h)} PT / ${t(h + 3)} ET`;
+    const pad = n => String(n).padStart(2, '0');
+    const end = h * 60 + mi + CLASS_MINUTES;
+    const d0 = CLASS_DATES[0].replace(/-/g, '');
+    const dates = `${d0}T${pad(h)}${pad(mi)}00/${d0}T${pad(Math.floor(end / 60))}${pad(end % 60)}00`;
+    const q = new URLSearchParams({ action: 'TEMPLATE', text: 'Soundcheck class (The Green Room Frequency)', dates, ctz: 'America/Los_Angeles', recur: `RRULE:FREQ=WEEKLY;COUNT=${CLASS_DATES.length}`, details: 'Weekly Soundcheck class on Zoom. The Zoom link goes in the Telegram group.' });
+    $('cal-box').append(btn('https://calendar.google.com/calendar/render?' + q.toString(), 'Add all 8 classes to Google Calendar'));
+  } else {
+    $('cal-box').append(soon('Once the poll locks the time, a calendar link goes in the Telegram group.'));
+  }
+  $('time-line').textContent = `Tuesdays on Zoom. ${timeText}.`;
+  $('date-list').innerHTML = CLASS_DATES.map((s, i) => `<li><b>${fmt(s)}</b><span>Class ${i + 1}</span></li>`).join('') + `<li class="show"><b>${SHOWCASE}</b><span>Showcase, time TBD</span></li>`;
+
+  // mirror bulbs around the frame
+  const b = document.getElementById('bulbs');
+  const pts = [];
+  for (let i = 0; i < 5; i++) { const x = 10 + i * 20; pts.push([x, 3.2], [x, 96.8]); }
+  for (let i = 0; i < 4; i++) { const y = 18 + i * 21.5; pts.push([3.4, y], [96.6, y]); }
+  b.innerHTML = pts.sort((p, q) => (p[1] - q[1]) || (p[0] - q[0])).map(([x, y], i) => `<span class="bulb" style="left:${x}%;top:${y}%;--i:${i}"></span>`).join('');
+
+  // simple page routing by #hash
+  const pages = [...document.querySelectorAll('main>section[data-page]')];
+  const navLinks = [...document.querySelectorAll('#nav a:not(.join)')];
+  function show() {
+    const id = location.hash.slice(1);
+    let page = pages.find(p => p.dataset.page === id);
+    let anchor = null;
+    if (!page && id) { anchor = document.getElementById(id); page = anchor && anchor.closest('section[data-page]'); }
+    if (!page) page = pages[0];
+    pages.forEach(p => p.classList.toggle('on', p === page));
+    navLinks.forEach(a => a.getAttribute('href') === '#' + page.dataset.page ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
+    if (anchor) anchor.scrollIntoView(); else window.scrollTo(0, 0);
+  }
+  addEventListener('hashchange', show);
+  show();
+}
+</script>
+</body>
+</html>
