@@ -394,7 +394,6 @@ footer p{margin:6px auto;color:var(--muted);font-size:15px}
       <div>
         <h2>A Soundcheck week</h2>
         <p class="lead">We meet once a week on Zoom for about 90 minutes.</p>
-        <p>Class is on Tuesdays, starting between 4:30 and 6 PM Pacific time. Members pick the exact start time in a poll in our Telegram group.</p>
         <p>If you miss a session, the recording goes to the group so you can catch up.</p>
       </div>
       <div>
@@ -453,8 +452,8 @@ footer p{margin:6px auto;color:var(--muted);font-size:15px}
   <div class="hero band">
     <div class="wrap" style="display:block">
       <p class="by">Soundcheck, Season 1</p>
-      <h1>You're in. Welcome to the room.</h1>
-      <p class="lead">If you just paid, you're officially part of Soundcheck. Thank you for saying yes to your voice. Here's everything you need before we start the week of February 8.</p>
+      <h1>You're in! Welcome to the green room.</h1>
+      <p class="lead">Your spot in Soundcheck is locked in. For 8 weeks you're gonna sing in front of people, get cheered on and called out in love, and come out braver. This goes deeper than just singing. Here's what to do before we start the week of February 8.</p>
     </div>
   </div>
 
@@ -463,7 +462,6 @@ footer p{margin:6px auto;color:var(--muted);font-size:15px}
       <ol class="session">
         <li><div><b>Join the Telegram group</b><span>This is where we stay connected all week. Class links, recordings and updates all go here.</span>
           <div class="btns" id="tg-box" style="margin-top:12px"></div></div></li>
-        <li><div><b>Vote on the class time</b><span>Class is on Tuesdays, starting between 4:30 and 6 PM Pacific time. The poll in the Telegram group picks the exact start time.</span></div></li>
         <li><div><b>Get Green Room Studio</b><span>Our practice app, with your progress playlist, a practice journal, your song list and the guide.</span>
           <div class="btns" id="app-box" style="margin-top:12px"></div></div></li>
         <li><div><b>Record your first take</b><span>Pick a song you love singing. Sing it, record it, and keep it, even if you hate it. That's take one of your progress playlist.</span></div></li>
@@ -471,11 +469,10 @@ footer p{margin:6px auto;color:var(--muted);font-size:15px}
     </div>
   </div>
 
-  <div class="band deep" id="dates">
+  <div class="band deep" id="calendar">
     <div class="wrap">
-      <h2>Save the dates</h2>
-      <p class="lead" id="time-line"></p>
-      <ul class="dates" id="date-list"></ul>
+      <h2>Add the class calendar</h2>
+      <p class="lead">One calendar with every class and the showcase. If anything moves, it updates on your calendar by itself.</p>
       <div class="btns" id="cal-box" style="margin-top:22px"></div>
       <p style="font-size:15px;color:var(--muted);margin-top:14px">Miss a class? The recording goes in the Telegram group so you can catch up.</p>
     </div>
@@ -595,7 +592,6 @@ footer p{margin:6px auto;color:var(--muted);font-size:15px}
   <img src="img/emblem.jpg" alt="elevateHERvoice studios">
   <nav aria-label="Footer">
     <a href="#home">Home</a><a href="#soundcheck">Soundcheck</a><a href="#about">About Leesh</a><a href="#policies">Policies</a>
-    <a href="https://www.threads.net/@the.girlinthesong" target="_blank" rel="noopener">Threads</a>
     <a href="https://elevatehervoice.github.io" target="_blank" rel="noopener">ElevateHER Voice Studios ↗</a>
   </nav>
   <p>The Green Room Frequency is a community by <a href="https://elevatehervoice.github.io" target="_blank" rel="noopener" style="color:var(--gold2)">ElevateHER Voice Studios</a>. Everyone is welcome.</p>
@@ -609,15 +605,12 @@ footer p{margin:6px auto;color:var(--muted);font-size:15px}
   if (START_DATE) document.getElementById('start-date').textContent = START_DATE;
 
   /* ---- Leesh: welcome page settings (the page at #welcome) ----
-     TELEGRAM_LINK: the group's invite link, e.g. "https://t.me/+abc123"
+     TELEGRAM_LINK: the group's invite link
      APP_LINK: the Green Room Studio link once it's ready
-     CLASS_TIME: start time in Pacific time once the poll is done, 24-hour, e.g. "17:00" for 5 PM */
+     CALENDAR_LINK: the share link of your Soundcheck Google Calendar once it's made */
   const TELEGRAM_LINK = "https://t.me/+CHF3-gazy0U2YTk5";
   const APP_LINK = "";
-  const CLASS_TIME = "";
-  const CLASS_MINUTES = 90;
-  const CLASS_DATES = ["2027-02-09","2027-02-16","2027-02-23","2027-03-02","2027-03-09","2027-03-16","2027-03-23","2027-03-30"];
-  const SHOWCASE = "Week of March 29";
+  const CALENDAR_LINK = "";
 
   const ok = u => /^https:\/\//.test(u);
   const $ = id => document.getElementById(id);
@@ -625,25 +618,7 @@ footer p{margin:6px auto;color:var(--muted);font-size:15px}
   const soon = text => { const p = document.createElement('p'); p.className = 'soon'; p.style.margin = '0'; p.textContent = text; return p; };
   $('tg-box').append(ok(TELEGRAM_LINK) ? btn(TELEGRAM_LINK, 'Join the Telegram group') : soon('Leesh will send you the invite link.'));
   $('app-box').append(ok(APP_LINK) ? btn(APP_LINK, 'Open Green Room Studio') : soon('Your link comes in the Telegram group before the first class.'));
-
-  const day = s => { const [y, m, d] = s.split('-').map(Number); return new Date(y, m - 1, d); };
-  const fmt = s => day(s).toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric' });
-  let timeText = 'Exact time picked in the Telegram poll';
-  if (/^\d{1,2}:\d{2}$/.test(CLASS_TIME)) {
-    const [h, mi] = CLASS_TIME.split(':').map(Number);
-    const t = (hh) => { const x = ((hh % 24) + 24) % 24; return `${x % 12 || 12}:${String(mi).padStart(2, '0')} ${x < 12 ? 'AM' : 'PM'}`; };
-    timeText = `${t(h)} PT / ${t(h + 3)} ET`;
-    const pad = n => String(n).padStart(2, '0');
-    const end = h * 60 + mi + CLASS_MINUTES;
-    const d0 = CLASS_DATES[0].replace(/-/g, '');
-    const dates = `${d0}T${pad(h)}${pad(mi)}00/${d0}T${pad(Math.floor(end / 60))}${pad(end % 60)}00`;
-    const q = new URLSearchParams({ action: 'TEMPLATE', text: 'Soundcheck class (The Green Room Frequency)', dates, ctz: 'America/Los_Angeles', recur: `RRULE:FREQ=WEEKLY;COUNT=${CLASS_DATES.length}`, details: 'Weekly Soundcheck class on Zoom. The Zoom link goes in the Telegram group.' });
-    $('cal-box').append(btn('https://calendar.google.com/calendar/render?' + q.toString(), 'Add all 8 classes to Google Calendar'));
-  } else {
-    $('cal-box').append(soon('Once the poll locks the time, a calendar link goes in the Telegram group.'));
-  }
-  $('time-line').textContent = `Tuesdays on Zoom. ${timeText}.`;
-  $('date-list').innerHTML = CLASS_DATES.map((s, i) => `<li><b>${fmt(s)}</b><span>Class ${i + 1}</span></li>`).join('') + `<li class="show"><b>${SHOWCASE}</b><span>Showcase, time TBD</span></li>`;
+  $('cal-box').append(ok(CALENDAR_LINK) ? btn(CALENDAR_LINK, 'Add the Soundcheck calendar') : soon('Your calendar link drops in the Telegram group once class days and times are locked in.'));
 
   // mirror bulbs around the frame
   const b = document.getElementById('bulbs');
