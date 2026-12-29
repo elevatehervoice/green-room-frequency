@@ -654,10 +654,12 @@ footer p{margin:6px auto;color:var(--muted);font-size:15px}
   /* ---- Leesh: welcome page settings (the page at #welcome) ----
      TELEGRAM_LINK: the group's invite link
      APP_LINK: the Green Room Studio link once it's ready
-     CALENDAR_LINK: the share link of your Soundcheck Google Calendar once it's made */
+     CALENDAR_LINK: the share link of your Soundcheck Google Calendar
+     ICAL_LINK: the calendar's "Public address in iCal format" (for Apple, Outlook and others) */
   const TELEGRAM_LINK = "https://t.me/+CHF3-gazy0U2YTk5";
   const APP_LINK = "";
-  const CALENDAR_LINK = "";
+  const CALENDAR_LINK = "https://calendar.google.com/calendar/u/0?cid=NDdmMjBmZTA1NTk5NTVhOGYzNjQ4NDRhZDI5MGJkNjIxZjA0ODkzOGVlMmM3NzhiYzBiMmNkZWViMDgwMmI5N0Bncm91cC5jYWxlbmRhci5nb29nbGUuY29t";
+  const ICAL_LINK = "https://calendar.google.com/calendar/ical/47f20fe0559955a8f364844ad290bd621f048938ee2c778bc0b2cdeeb0802b97%40group.calendar.google.com/public/basic.ics";
 
   const ok = u => /^https:\/\//.test(u);
   const $ = id => document.getElementById(id);
@@ -665,7 +667,9 @@ footer p{margin:6px auto;color:var(--muted);font-size:15px}
   const soon = text => { const p = document.createElement('p'); p.className = 'soon'; p.style.margin = '0'; p.textContent = text; return p; };
   $('tg-box').append(ok(TELEGRAM_LINK) ? btn(TELEGRAM_LINK, 'Join the Telegram group') : soon('Leesh will send you the invite link.'));
   $('app-box').append(ok(APP_LINK) ? btn(APP_LINK, 'Open Green Room Studio') : soon('Your link comes in the Telegram group before the first class.'));
-  $('cal-box').append(ok(CALENDAR_LINK) ? btn(CALENDAR_LINK, 'Add the Soundcheck calendar') : soon('Calendar link coming soon.'));
+  if (ok(CALENDAR_LINK)) $('cal-box').append(btn(CALENDAR_LINK, 'Add to Google Calendar'));
+  if (ok(ICAL_LINK)) { const a = btn(ICAL_LINK.replace(/^https:/, 'webcal:'), 'Add to Apple or Outlook'); a.className = 'btn line arrow'; a.removeAttribute('target'); $('cal-box').append(a); }
+  if (!ok(CALENDAR_LINK) && !ok(ICAL_LINK)) $('cal-box').append(soon('Calendar link coming soon.'));
 
   // mirror bulbs around the frame
   const b = document.getElementById('bulbs');
