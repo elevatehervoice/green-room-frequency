@@ -244,6 +244,11 @@ footer::before{content:"";position:absolute;left:0;right:0;top:0;height:1px;back
 footer img{width:min(360px,82%);margin:0 auto 22px;mix-blend-mode:screen}
 footer nav{justify-content:center;flex-wrap:wrap;margin:0 0 14px;overflow:visible;width:auto}
 footer nav a[aria-current]::after{content:none}
+.fcols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;max-width:760px;margin:0 auto 22px;text-align:left}
+.fcols h3{font-size:16px;color:var(--gold2);margin:0 0 8px}
+.fcols a{display:block;color:var(--muted);text-decoration:none;padding:6px 0;min-height:36px}
+.fcols a:hover{color:var(--cream)}
+@media(max-width:600px){.fcols{grid-template-columns:1fr 1fr}}
 footer p{margin:6px auto;color:var(--muted);font-size:15px}
 </style>
 </head>
@@ -369,7 +374,7 @@ footer p{margin:6px auto;color:var(--muted);font-size:15px}
         <a class="btn gold pay" id="join-top" href="https://buy.stripe.com/00w28l1pWbeHedfgm08k805" target="_blank" rel="noopener">Join Soundcheck for $144</a>
         <a class="btn line" href="#week">What a week looks like</a>
       </div>
-      <p class="agree pay-note">By joining, you agree to the <a href="#policies">Soundcheck policies</a>. Need another way to pay? <a href="#contact">Message me</a>.</p>
+      <p class="agree pay-note">By joining, you agree to the <a href="#terms">Terms &amp; Conditions</a> and <a href="#refund">Refund Policy</a>. Need another way to pay? <a href="#contact">Message me</a>.</p>
     </div>
   </div>
 
@@ -444,7 +449,7 @@ footer p{margin:6px auto;color:var(--muted);font-size:15px}
       <h2 id="cta-h">Take one of the 8 spots.</h2>
       <p class="lead" id="cta-p">$144 for 8 weeks plus the showcase. You'll pay securely on Stripe.</p>
       <div class="btns"><a class="btn gold pay" id="join-cta" href="https://buy.stripe.com/00w28l1pWbeHedfgm08k805" target="_blank" rel="noopener">Join Soundcheck</a></div>
-      <p class="agree pay-note">By joining, you agree to the <a href="#policies">Soundcheck policies</a>. Need another way to pay? <a href="#contact">Message me</a>.</p>
+      <p class="agree pay-note">By joining, you agree to the <a href="#terms">Terms &amp; Conditions</a> and <a href="#refund">Refund Policy</a>. Need another way to pay? <a href="#contact">Message me</a>.</p>
     </div>
   </div>
 </section>
@@ -484,77 +489,206 @@ footer p{margin:6px auto;color:var(--muted);font-size:15px}
     <div class="wrap">
       <h2>See you in the green room.</h2>
       <p class="lead">Got a question before we start? Hit me up however works for you: message me in the Telegram group, email <a href="mailto:elevatehervoicestudios@gmail.com">elevatehervoicestudios@gmail.com</a>, or DM me on <a href="https://www.instagram.com/elevate.hervoice" target="_blank" rel="noopener">Instagram</a> or <a href="https://www.threads.net/@the.girlinthesong" target="_blank" rel="noopener">Threads</a>.</p>
-      <p class="agree">All sales are final. There are no refunds once you've paid. Read the <a href="#policies">Soundcheck policies</a>.</p>
+      <p class="agree">All sales are final. There are no refunds once you've paid. Read the <a href="#refund">Refund Policy</a>.</p>
     </div>
   </div>
 </section>
 
-<!-- ============ POLICIES ============ -->
-<section data-page="policies">
+<!-- ============ TERMS & CONDITIONS ============ -->
+<section data-page="terms">
   <div class="hero band">
     <div class="wrap" style="display:block">
       <p class="by">The Green Room Frequency</p>
-      <h1>Soundcheck policies</h1>
-      <p class="lead">These cover Soundcheck, Season 1, and every season after it. When you join, you're agreeing to these.</p>
+      <h1>Terms &amp; Conditions</h1>
+      <p class="lead">Last updated: December 28, 2026</p>
     </div>
   </div>
   <div class="band pol">
     <div class="wrap">
-      <h2>Payment and schedule</h2>
+      <p style="max-width:760px">These terms cover The Green Room Frequency, including Soundcheck, Season 1, and every season after it. The Green Room Frequency is run by ElevateHER Voice Studios. That's me, Leesh, so when you see "I" or "me" here, that's who it means. When you pay for a season or use anything that comes with it, you're agreeing to these terms, my <a href="#privacy">Privacy Policy</a> and my <a href="#refund">Refund Policy</a>.</p>
+      <h2>1. The program</h2>
       <ul class="list">
-        <li>Your payment covers the whole season: 8 weekly classes on Zoom, the showcase, and everything that comes with it.</li>
-        <li>All sales are final. There are no refunds once you've paid.</li>
+        <li>Each season is a set of weekly group classes on Zoom, plus a showcase at the end.</li>
+        <li>A season can include guest coaches, a private Telegram group, class recordings, the guidebook, the Green Room Studio practice app and other materials I share with members.</li>
+        <li>What's included can change a little from season to season. The season's own page says what's in it.</li>
+      </ul>
+      <h2>2. Who can join</h2>
+      <ul class="list">
+        <li>You must be 18 or older.</li>
+        <li>The information you give me when you sign up or pay has to be true and yours.</li>
+        <li>This is a committed room. Show up, sing every week and practice in between. If you're joining this and not taking it seriously, it's not for you.</li>
+      </ul>
+      <h2>3. Payment</h2>
+      <ul class="list">
+        <li>The price of a season is shown on the site before you pay, and it covers the whole season.</li>
+        <li>Payments are handled by Stripe. I never see or store your full card number.</li>
+        <li>If you pay with a payment plan through Stripe or another provider, you're responsible for finishing those payments, even if you stop coming to class.</li>
+      </ul>
+      <h2>4. Refunds</h2>
+      <ul class="list">
+        <li>All sales are final. There are no refunds once you've paid. The full details are in the <a href="#refund">Refund Policy</a>.</li>
         <li>Your spot is yours. You can't hand it off or sell it to someone else.</li>
+      </ul>
+      <h2>5. Schedule changes</h2>
+      <ul class="list">
         <li>If I have to move a class, I'll tell you in the Telegram group as early as I can. The moved class still counts as part of your season.</li>
+        <li>Class dates are on the shared Soundcheck calendar, which updates when anything changes.</li>
       </ul>
-      <h2>Missed classes</h2>
+      <h2>6. Missed classes and recordings</h2>
       <ul class="list">
-        <li>Life happens. If you miss a class, the recording goes in the Telegram group so you can catch up.</li>
-        <li>Missed classes aren't redone live.</li>
-        <li>If you know you'll miss a week, let me know in the group.</li>
-      </ul>
-      <h2>Recordings and your privacy</h2>
-      <ul class="list">
-        <li>Classes are recorded on Zoom so anyone who misses can catch up.</li>
+        <li>Classes are recorded on Zoom so anyone who misses one can catch up.</li>
+        <li>If you miss a class, the recording goes in the Telegram group. Missed classes aren't redone live.</li>
+        <li>You keep access to your season's recordings for life, for your own personal use.</li>
         <li>Recordings are for members only. Don't download, screen record, share or post them anywhere.</li>
+      </ul>
+      <h2>7. Your voice and your privacy</h2>
+      <ul class="list">
         <li>I won't post any clip of you without asking you first. If I ever share clips, it's only on social media to help the community grow, and only with permission from everyone in the clip.</li>
         <li>Friends and family can watch the showcase. Same rule: nothing of you gets posted without your OK.</li>
         <li>What people share in class stays in class. That goes for their voices, their stories and their mistakes.</li>
       </ul>
-      <h2>Community rules</h2>
+      <h2>8. Community rules</h2>
       <ul class="list">
-        <li>This is a committed room. Show up, sing every week, and practice in between. If you're joining this and not taking it seriously, it's not for you.</li>
-        <li>You must be 18 or older to join.</li>
         <li>This room is open to everybody. Hateful, rude or disrespectful comments aren't allowed, in class or in Telegram.</li>
-        <li>Notes come from me and the guest teachers. Your job is to cheer everybody on, not critique them.</li>
+        <li>Notes come from me and the guest coaches. Your job is to cheer everybody on, not critique them.</li>
         <li>The Telegram group is for paying members only. Don't add people or share the invite link.</li>
-        <li>If someone breaks these rules, I can remove them from class and the group.</li>
+        <li>If someone breaks these rules, I can remove them from class and the group, without a refund.</li>
       </ul>
-      <h2>The practice app, guidebook and class materials</h2>
+      <h2>9. The practice app, guidebook and class materials</h2>
       <ul class="list">
-        <li>The practice app, the guidebook, class recordings and anything else I give you are for your own personal use while you're a member.</li>
+        <li>The practice app, the guidebook, class recordings and anything else I give you are for your own personal use.</li>
         <li>Don't share your app link, the guidebook or recordings with anyone outside the group.</li>
         <li>Don't copy, rebuild, resell or pass off the app, the guidebook or class content as your own.</li>
         <li>The takes you record in the app stay on your phone. I can't see them unless you send them to me or post them in the group. Your voice and your recordings are yours.</li>
-        <li>Everything else belongs to ElevateHER Voice Studios. &copy; 2027 ElevateHER Voice Studios. All rights reserved.</li>
+        <li>Everything else belongs to ElevateHER Voice Studios.</li>
       </ul>
-      <h2>Taking care of your voice</h2>
+      <h2>10. Taking care of your voice</h2>
       <ul class="list">
-        <li>I'm a facilitator, not a trained vocal coach, and I'm not a doctor. Guest teachers share what they know. Nothing in class is medical advice.</li>
+        <li>I'm a facilitator, not a trained vocal coach, and I'm not a doctor. Guest coaches share what they know. Nothing in class is medical advice.</li>
         <li>Sing within what feels okay for your body. If something hurts, stop and rest.</li>
         <li>If you have pain, hoarseness that won't go away, or a voice condition, check with a doctor or voice specialist.</li>
         <li>You're responsible for how you use your voice in and out of class.</li>
       </ul>
-      <h2>What I can't promise</h2>
+      <h2>11. What I can't promise</h2>
       <ul class="list">
         <li>I can't promise a certain result. What you get out of this comes from showing up and doing the work.</li>
+        <li>If something goes wrong on my end, the most I'm responsible for is what you paid for that season.</li>
       </ul>
-      <h2>If anything changes</h2>
+      <h2>12. Emails</h2>
       <ul class="list">
-        <li>If these policies change, I'll post it in the Telegram group before it takes effect.</li>
-        <li>Questions? Message me in the group.</li>
+        <li>When you sign up or pay, I may email you about your season, like class updates and links.</li>
+        <li>I may also email you about future seasons. You can unsubscribe from those anytime by replying or using the link in the email.</li>
       </ul>
-      <div class="btns" style="margin-top:32px"><a class="btn gold" href="#soundcheck">Back to Soundcheck</a></div>
+      <h2>13. Changes to these terms</h2>
+      <ul class="list">
+        <li>If these terms change, I'll update the date at the top and post it in the Telegram group before it takes effect.</li>
+      </ul>
+      <h2>14. Governing law</h2>
+      <ul class="list">
+        <li>These terms follow the laws of the State of California. If something comes up, message me first so we can try to work it out together.</li>
+      </ul>
+      <h2>15. Contact</h2>
+      <ul class="list">
+        <li>Questions about these terms? Email <a href="mailto:elevatehervoicestudios@gmail.com">elevatehervoicestudios@gmail.com</a> or message me in the Telegram group.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REFUND POLICY ============ -->
+<section data-page="refund">
+  <div class="hero band">
+    <div class="wrap" style="display:block">
+      <p class="by">The Green Room Frequency</p>
+      <h1>Refund Policy</h1>
+      <p class="lead">Last updated: December 28, 2026</p>
+    </div>
+  </div>
+  <div class="band pol">
+    <div class="wrap">
+      <h2>All sales are final</h2>
+      <ul class="list">
+        <li>There are no refunds once you've paid for a season of The Green Room Frequency, including Soundcheck, Season 1.</li>
+        <li>That includes classes you miss. If you miss a class, the recording goes in the Telegram group so you can catch up.</li>
+        <li>Your spot can't be transferred or sold to someone else.</li>
+      </ul>
+      <h2>Payment plans</h2>
+      <ul class="list">
+        <li>If you paid with a payment plan, you're responsible for finishing every payment, even if you stop coming to class.</li>
+      </ul>
+      <h2>If you're removed</h2>
+      <ul class="list">
+        <li>If you're removed for breaking the community rules in the <a href="#terms">Terms &amp; Conditions</a>, there's no refund.</li>
+      </ul>
+      <h2>Questions about a charge</h2>
+      <ul class="list">
+        <li>If something looks wrong with your payment, email <a href="mailto:elevatehervoicestudios@gmail.com">elevatehervoicestudios@gmail.com</a> before you contact your bank, and I'll look into it right away.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRIVACY POLICY ============ -->
+<section data-page="privacy">
+  <div class="hero band">
+    <div class="wrap" style="display:block">
+      <p class="by">The Green Room Frequency</p>
+      <h1>Privacy Policy</h1>
+      <p class="lead">Last updated: December 28, 2026</p>
+    </div>
+  </div>
+  <div class="band pol">
+    <div class="wrap">
+      <p style="max-width:760px">This explains what information ElevateHER Voice Studios (that's me, Leesh) collects through The Green Room Frequency and what I do with it.</p>
+      <h2>What I collect</h2>
+      <ul class="list">
+        <li><b>Waitlist form:</b> your first name, email, whether you're 18 or older, and what made you want to join.</li>
+        <li><b>Payment:</b> your name, email and payment details go to Stripe, which handles the payment. I see that you paid, but never your full card number.</li>
+        <li><b>Class and group:</b> what you share in Zoom classes, the Telegram group and messages to me, including class recordings with your voice and video.</li>
+        <li><b>Emails:</b> anything you send me by email or direct message.</li>
+      </ul>
+      <h2>How I use it</h2>
+      <ul class="list">
+        <li>To run the season: sending class links, updates, recordings and your welcome email.</li>
+        <li>To let you know when doors open and about future seasons. You can unsubscribe anytime.</li>
+        <li>To answer your questions and keep the community safe.</li>
+      </ul>
+      <h2>Who else handles it</h2>
+      <ul class="list">
+        <li>I use a few services to run things: Stripe for payments, Google (Forms, Gmail and Calendar), Zoom for classes and recordings, and Telegram for the group. Each has its own privacy policy.</li>
+        <li>I don't sell your information, and I don't share it with anyone else unless the law requires it.</li>
+      </ul>
+      <h2>This website</h2>
+      <ul class="list">
+        <li>This site doesn't use ad trackers or advertising cookies.</li>
+        <li>It's hosted on GitHub Pages and loads fonts from Google, so those services may see basic technical details like your IP address when the page loads.</li>
+        <li>Links to other sites, like Instagram, Threads, Stripe and Telegram, follow those sites' own privacy policies.</li>
+      </ul>
+      <h2>The practice app</h2>
+      <ul class="list">
+        <li>The takes you record in the Green Room Studio app stay on your phone. I can't see them unless you send them to me or post them in the group.</li>
+      </ul>
+      <h2>Your choices</h2>
+      <ul class="list">
+        <li>You can ask me what information I have about you, ask me to fix it, or ask me to delete it. Email me and I'll take care of it, unless I have to keep something, like payment records, for legal or tax reasons.</li>
+        <li>If you live in California, you have these rights under California law too.</li>
+      </ul>
+      <h2>Keeping it safe</h2>
+      <ul class="list">
+        <li>I keep your information only as long as I need it to run the program, and I take reasonable steps to protect it. No system is perfect, though, so I can't promise it's 100% secure.</li>
+      </ul>
+      <h2>Age</h2>
+      <ul class="list">
+        <li>The Green Room Frequency is for adults 18 and older. If I find out someone under 18 signed up, I'll delete their information.</li>
+      </ul>
+      <h2>Changes</h2>
+      <ul class="list">
+        <li>If this policy changes, I'll update the date at the top.</li>
+      </ul>
+      <h2>Contact</h2>
+      <ul class="list">
+        <li>Questions or requests? Email <a href="mailto:elevatehervoicestudios@gmail.com">elevatehervoicestudios@gmail.com</a>.</li>
+      </ul>
     </div>
   </div>
 </section>
@@ -608,11 +742,12 @@ footer p{margin:6px auto;color:var(--muted);font-size:15px}
 
 <footer class="band">
   <img src="img/emblem.jpg" alt="elevateHERvoice studios">
-  <nav aria-label="Footer">
-    <a href="#home">Home</a><a href="#soundcheck">Soundcheck</a><a href="#about">About Leesh</a><a href="#policies">Policies</a><a href="#contact">Contact</a>
-    <a href="https://elevatehervoice.github.io" target="_blank" rel="noopener">ElevateHER Voice Studios ↗</a>
-  </nav>
-  <p>The Green Room Frequency is a community by <a href="https://elevatehervoice.github.io" target="_blank" rel="noopener" style="color:var(--gold2)">ElevateHER Voice Studios</a>. Everyone is welcome.</p>
+  <div class="fcols">
+    <div><h3>Explore</h3><a href="#soundcheck">Soundcheck</a><a href="#about">About Leesh</a></div>
+    <div><h3>Company</h3><a href="#contact">Contact Us</a><a href="https://elevatehervoice.github.io" target="_blank" rel="noopener">ElevateHER Voice Studios ↗</a></div>
+    <div><h3>Policies</h3><a href="#privacy">Privacy Policy</a><a href="#terms">Terms &amp; Conditions</a><a href="#refund">Refund Policy</a></div>
+  </div>
+  <p>&copy; <span id="yr">2026</span> ElevateHER Voice Studios. All rights reserved.</p>
 </footer>
 
 <script>
@@ -671,6 +806,8 @@ footer p{margin:6px auto;color:var(--muted);font-size:15px}
   if (ok(ICAL_LINK)) { const a = btn(ICAL_LINK.replace(/^https:/, 'webcal:'), 'Add to Apple or Outlook'); a.className = 'btn line arrow'; a.removeAttribute('target'); $('cal-box').append(a); }
   if (!ok(CALENDAR_LINK) && !ok(ICAL_LINK)) $('cal-box').append(soon('Calendar link coming soon.'));
 
+  { const y = document.getElementById('yr'); if (y) y.textContent = new Date().getFullYear(); }
+
   // mirror bulbs around the frame
   const b = document.getElementById('bulbs');
   const pts = [];
@@ -682,7 +819,8 @@ footer p{margin:6px auto;color:var(--muted);font-size:15px}
   const pages = [...document.querySelectorAll('main>section[data-page]')];
   const navLinks = [...document.querySelectorAll('#nav a:not(.join)')];
   function show() {
-    const id = location.hash.slice(1);
+    const raw = location.hash.slice(1);
+    const id = raw === 'policies' ? 'terms' : raw;
     let page = pages.find(p => p.dataset.page === id);
     let anchor = null;
     if (!page && id) { anchor = document.getElementById(id); page = anchor && anchor.closest('section[data-page]'); }
