@@ -343,6 +343,22 @@ html.rv .reveal.in{opacity:1;transform:none}
 
 /* slow gold specks floating over the page */
 #sparkle{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:15;mix-blend-mode:screen}
+
+/* one-page layout (Jan 2027) */
+html{scroll-padding-top:110px}
+.who{margin-top:44px;max-width:780px}.who h3{font-size:clamp(24px,3vw,30px);margin-bottom:.4em}
+.season h2.big{font-size:clamp(40px,6vw,68px)}
+.season .builds{margin-top:34px}
+.arc-cap{margin:22px 0 0;color:var(--gold2);font:italic 500 19px var(--serif)}
+.season .arc{margin-top:12px}
+.story{margin-top:22px;border-block:1px solid rgba(232,184,96,.28)}
+.story summary{cursor:pointer;list-style:none;padding:14px 0;color:var(--gold2);font-weight:600;min-height:44px;display:flex;align-items:center}
+.story summary::-webkit-details-marker{display:none}
+.story summary::after{content:"+";margin-left:auto;font-size:24px;color:var(--gold)}
+.story[open] summary::after{content:"\2212"}
+.story .body{padding:0 0 16px;color:var(--muted)}
+.reach{margin-top:26px;color:var(--muted);font-size:15.5px}
+.reach a{color:var(--gold2)}
 </style>
 </head>
 
@@ -356,35 +372,36 @@ html.rv .reveal.in{opacity:1;transform:none}
       <img src="img/lotus.jpg" alt="">
       <span>The Green Room Frequency<small>by elevateHERvoice studios</small></span>
     </a>
-    <a class="mjoin" href="#soundcheck">Join</a>
+    <a class="mjoin" href="#contact">Join</a>
     <nav id="nav" aria-label="Pages">
-      <a href="#home">Home</a>
       <a href="#soundcheck">Soundcheck</a>
+      <a href="#included">What to expect</a>
       <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-      <a class="join" href="#soundcheck">Join Soundcheck</a>
+      <a href="#faq">FAQ</a>
+      <a class="join" href="#contact">Join waitlist</a>
     </nav>
   </div>
 </header>
 
 <main>
 
-<!-- ============ HOME ============ -->
+<!-- ============ ONE PAGE (approved copy, Jan 1 2027) ============ -->
 <section data-page="home">
-  <div class="hero band">
+  <div class="hero band" id="top">
     <div class="wrap">
       <div>
-        <p class="by">A virtual singing community by elevateHERvoice studios</p>
-        <h1>Practice all week. Come sing in front of other singers like you and vocal coaches. Grow together.</h1>
-        <p class="lead">The Green Room Frequency is a weekly room on Zoom where singers perform for each other, get real notes, and get braver as the season goes. It's a room where you can be honest about where your voice is right now.</p>
+        <p class="by">A virtual singing community by ElevateHER Voice Studios</p>
+        <h1>Practice on your own time. Grow with other singers. Find your voice in the room.</h1>
+        <p class="lead">The Green Room Frequency is an online singing community where people come together on Zoom to learn, share, and grow throughout the season. You’ll have opportunities to sing in front of other singers, learn from guest vocal coaches during certain sessions, and get feedback along the way. It’s a space where you can be honest about where your voice is right now and keep working toward where you want it to go.</p>
         <div class="btns">
-          <a class="btn gold" href="#soundcheck">See Soundcheck, Season 1</a>
+          <a class="btn gold pay" href="https://preview.mailerlite.io/forms/2895799/208334766698660916/share" target="_blank" rel="noopener" data-open-label="Join Soundcheck for $144">Join waitlist</a>
+          <a class="btn line" href="#soundcheck">How it works</a>
         </div>
       </div>
       <div class="mirror" aria-hidden="true">
         <div class="glass"><img src="img/moon.jpg" alt=""></div>
         <div class="bulbs" id="bulbs"></div>
-        <div class="sign"><i></i>You're on in five</div>
+        <div class="sign"><i></i>You’re on in five.</div>
       </div>
     </div>
   </div>
@@ -392,178 +409,89 @@ html.rv .reveal.in{opacity:1;transform:none}
   <div class="cream band">
     <div class="wrap">
       <h2>The green room is where you get ready to be brave.</h2>
-      <p class="lead">It's the room right before the stage. Your nerves are in there with you, and so are people who want you to walk out and shine. That's what this is, every week.</p>
       <div class="rhythm">
-        <div><b>Practice</b><p>All week, on your own time. Live with your song.</p></div>
-        <div><b>Share</b><p>We meet once a week on Zoom, and when it's your turn, you sing for the group, even when it feels scary.</p></div>
-        <div><b>Grow</b><p>You get notes from guest coaches in their sessions, and between classes you can send me clips in our Telegram Feedback topic, so you know what's working and what to work on next.</p></div>
+        <div><b>Practice</b><p>All week, on your own time. Live with your song and keep growing.</p></div>
+        <div><b>Share</b><p>We meet once a week on Zoom. Throughout the season, you’ll have opportunities to share your voice with the group, get comfortable being heard, and learn from the experience of singing in front of others.</p></div>
+        <div><b>Grow</b><p>Guest vocal coaches join us during certain sessions to share their knowledge and feedback. Between sessions, you can also send me clips through our Telegram Feedback topic to hear what’s working and what to keep working on.</p></div>
+      </div>
+      <div class="who">
+        <h3>Who it’s for</h3>
+        <p class="lead">People who love to sing and want to keep growing. You might have been singing for years. You might mostly sing in the car. You might be just getting started. Skill level doesn’t determine whether you belong here. There’s room to learn, practice, and grow wherever you’re starting from.</p>
+        <p class="callout">You don’t have to be polished or confident to join. You just have to want to grow and be ready to show up for yourself.</p>
       </div>
     </div>
   </div>
 
-  <div class="band">
-    <div class="wrap split">
-      <div>
-        <h2>Who it's for</h2>
-        <p class="lead">Adults who love to sing and are ready to take it seriously. You might have been singing for years. You might mostly sing in the car. Skill level doesn't matter here. Mindset does.</p>
-        <p>Open to everyone: men, women, any race, any background.</p>
-      </div>
-      <div>
-        <ul class="list">
-          <li>You want to grow as a singer, and you're ready to do the work.</li>
-          <li>You want to get comfortable singing in front of other singers like you and vocal coaches.</li>
-          <li>You also want to sing for yourself, in a way that heals your inner child and your soul.</li>
-          <li>You're willing to show up and share even when it feels scary.</li>
-        </ul>
-        <p class="callout">You don't have to be polished or confident to join. You just have to want to grow and be ready to show up for yourself.</p>
-      </div>
-    </div>
-  </div>
-
-  <div class="plum band">
-    <div class="wrap">
-      <h2 id="season-h">Season 1: doors open January 7</h2>
-      <div class="offer-row">
-        <div>
-          <div class="count" data-count></div>
-          <div class="offer">
-            <h3>Soundcheck, Season 1</h3>
-            <div class="price">$144<small>8 weeks + a live showcase</small></div>
-            <p>Weekly group sessions on Zoom with only 8 spots. Sing for the group, then perform your song for friends and family at the end.</p>
-            <div class="btns"><a class="btn gold arrow" href="#soundcheck">See the season</a></div>
-          </div>
-        </div>
-        <div class="invite">
-          <div class="env">
-            <div class="back"></div>
-            <div class="card" aria-live="polite">
-              <p class="k">You're invited</p>
-              <h3>Come sing with us.</h3>
-              <p class="w">A space to sing in front of other singers like you and vocal coaches.</p>
-              <ul>
-                <li>Soundcheck, Season 1</li>
-                <li>Starts the week of February 8</li>
-                <li>Only 8 spots</li>
-              </ul>
-            </div>
-            <div class="front"></div>
-            <div class="flap"><span class="seal">GRF</span></div>
-          </div>
-          <button class="btn line" type="button" data-open-invite aria-expanded="false">Open your invite</button>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div class="band deep">
-    <div class="wrap about-grid">
-      <div class="portrait" style="max-width:300px"><img src="img/leesh.jpg" alt="Portrait of Leesh"></div>
-      <div>
-        <h2>Hi, I'm Leesh.</h2>
-        <p class="lead">I'm a mom of three with a day job. I'm still critical of my own voice, and I still sing anyway, because music is how I process and heal. I started this room because singers need that Saturday feeling again.</p>
-        <div class="btns"><a class="btn line arrow" href="#about">Read my story</a></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ SOUNDCHECK ============ -->
-<section data-page="soundcheck">
-  <div class="hero band">
+  <div class="hero band season" id="soundcheck">
     <div class="wrap" style="display:block">
       <p class="by">The Green Room Frequency presents</p>
-      <h1>Soundcheck, Season 1</h1>
-      <p class="lead">Eight weeks of singing on Zoom in front of other singers like you, with guest vocal coaches during certain sessions, and then a live showcase. It's a small group, and everyone gets a chance to be heard this season.</p>
+      <h2 class="big">Soundcheck, Season 1</h2>
+      <p class="lead">Eight weeks of growing as a singer, sharing your voice, and learning alongside other people who love to sing. We’ll meet weekly on Zoom, welcome guest vocal coaches during certain sessions, and wrap up the season with a live virtual showcase. It’s a small group, giving everyone room to participate, learn, and grow.</p>
       <div class="facts">
-        <div><b>8 weeks</b><span>on Zoom</span></div>
-        <div><b>1 showcase</b><span>live, friends and family welcome</span></div>
-        <div><b>8 spots</b><span>only, so you will be heard</span></div>
+        <div><b>8 weeks</b><span>meeting once a week on Zoom</span></div>
+        <div><b>1</b><span>live Zoom showcase, friends and family welcome</span></div>
+        <div><b>8 spots</b><span>available</span></div>
         <div><b>$144</b><span>for the season</span></div>
       </div>
       <div class="start" id="start">
-        <p><span>Season 1 starts:</span> <b id="start-date">the week of February 8, 2027</b></p>
-        <p><span>Doors open:</span> <b id="doors-date">January 7</b></p>
+        <p><span>Season 1 starts:</span> <b id="start-date">The week of February 8, 2027</b></p>
+        <p><span>Doors open:</span> <b id="doors-date">January 7, 2027</b></p>
         <p><span>Sign-ups close:</span> <b>January 31, 2027</b></p>
-        <p><span>Showcase:</span> <b>the week of March 29, 2027 (time TBA)</b></p>
+        <p><span>Showcase:</span> <b>The week of March 29, 2027 (time TBA)</b></p>
+      </div>
+      <p class="lead" id="week">We meet once a week on Zoom for one hour. If you miss a session, the recording goes to the group so you can catch up.</p>
+      <h3 class="builds">How the season builds</h3>
+      <p>You’ll spend the season getting more comfortable with your voice, exploring a song you want to grow with, and building toward our live showcase. Along the way, you’ll have opportunities to share your progress and learn from the coaches and other singers in the room.</p>
+      <p class="arc-cap">8 Weeks of Soundcheck → Live Showcase</p>
+      <div class="arc" aria-label="8 Weeks of Soundcheck, then the Live Showcase">
+        <span class="o">1</span><span class="o">2</span><span class="o">3</span><span class="o">4</span>
+        <span class="o">5</span><span class="o">6</span><span class="o">7</span><span class="o">8</span>
+        <span class="sh">Showcase</span>
       </div>
       <div class="count" data-count></div>
       <div class="btns">
-        <a class="btn gold pay" id="join-top" href="https://preview.mailerlite.io/forms/2895799/208334766698660916/share" target="_blank" rel="noopener" data-open-label="Join Soundcheck for $144">Put me on the list</a>
-        <a class="btn line" href="#week">What a week looks like</a>
+        <a class="btn gold pay" id="join-top" href="https://preview.mailerlite.io/forms/2895799/208334766698660916/share" target="_blank" rel="noopener" data-open-label="Join Soundcheck for $144">Join waitlist</a>
       </div>
       <p class="agree pay-note" hidden>By joining, you agree to the <a href="#terms">Terms &amp; Conditions</a> and <a href="#refund">Refund Policy</a>. Need another way to pay? <a href="#contact">Message me</a>.</p>
     </div>
   </div>
 
-  <div class="cream band">
+  <div class="band deep" id="included">
     <div class="wrap">
-      <h2>How the season builds</h2>
-      <p class="lead">You start by getting comfortable being heard. Then you pick one song to grow with. Then you sing it live.</p>
-      <div class="arc" aria-label="Weeks 1 to 8, then the showcase">
-        <span class="o">1</span><span class="o">2</span><span class="o">3</span><span class="o">4</span>
-        <span class="s">5</span><span class="s">6</span><span class="s">7</span><span class="s">8</span>
-        <span class="sh">Showcase</span>
-      </div>
-      <div class="arc-key">
-        <div><h3><i style="background:#cfe0d3;border:1px solid #9bb8a3"></i>Open weeks</h3><p>Sing whatever you want. Get used to being heard, and get used to the room.</p></div>
-        <div><h3><i style="background:#173a2c"></i>Your song</h3><p>Near the end, you choose one song to grow with and keep working on it.</p></div>
-        <div><h3><i style="background:var(--gold)"></i>The showcase</h3><p>Everyone performs their song live on Zoom. Friends and family can come watch. This is what you've been building toward.</p></div>
-      </div>
-      <p style="font-size:14.5px;color:#6a614e;margin-top:14px">The exact week you switch to your song can shift with the group.</p>
-    </div>
-  </div>
-
-  <div class="band" id="week">
-    <div class="wrap split">
-      <div>
-        <h2>A Soundcheck week</h2>
-        <p class="lead">We meet once a week on Zoom for one hour.</p>
-        <p>If you miss a session, the recording goes to the group so you can catch up.</p>
-      </div>
-      <div>
-        <ol class="session">
-          <li><div><b>You sing</b><span>When it's your turn, bring a verse and a chorus of what you've been working on, nerves and all.</span></div></li>
-          <li><div><b>You get real notes</b><span>You get cheered on and called out in love, so you know what's working and what to work on next.</span></div></li>
-          <li><div><b>Guest coaches</b><span>Different coaches come through during certain sessions to teach what they know best and give notes. You take what works for you into your own practice.</span></div></li>
-        </ol>
-      </div>
-    </div>
-  </div>
-
-  <div class="band deep">
-    <div class="wrap split">
-      <div>
-        <span class="tag">What to expect</span>
-        <h2>Between sessions</h2>
-        <p class="lead">The practice happens all week on your own time. Take what you learn from our guest coaches, your own coaches, the feedback you get and your own observations, and let it help your practice routine. These pieces are still being set up, so details may change before the season starts.</p>
-        <ul class="list">
-          <li><b>A private Telegram group</b> where we stay connected between sessions, celebrate each other's wins, talk through the hard parts, and share resources and ideas.</li>
-          <li><b>A Feedback topic in Telegram</b> where you can send me clips to view and/or listen to. I'll give you my feedback on what's working and what to keep working on.</li>
-          <li><b>Green Room Studio</b>, our practice app. Record yourself through the season on your progress playlist, listen back, and hear how far you've come. It also has a practice journal and your song list.</li>
-          <li><b>The guidebook</b>, a resource with tips for practicing, taking care of your voice and getting the most out of the season.</li>
-          <li><b>Short artistry lessons</b> throughout the season, with a group conversation in Telegram.</li>
-        </ul>
-      </div>
-      <figure class="phones">
-        <div class="phone a"><img src="img/app-today.jpg" alt="Green Room Studio on a phone: the Today screen, with today's takes and the practice journal" loading="lazy"></div>
-        <div class="phone b"><img src="img/app-studio.jpg" alt="Green Room Studio on a phone: the Studio screen, with a karaoke track, your vocal and a record button" loading="lazy"></div>
-        <figcaption>Green Room Studio, your practice app</figcaption>
-      </figure>
-    </div>
-  </div>
-
-  <div class="cream band">
-    <div class="wrap split">
-      <div>
-        <h2>Is this for you?</h2>
-        <p class="lead">Beginners are welcome here. We'd love to have you, and here's what we ask:</p>
-      </div>
+      <span class="tag">What to expect</span>
+      <h2>Between sessions</h2>
+      <p class="lead">The practice happens all week on your own time. Take what you learn from our guest coaches, your own coaches, the feedback you get and your own observations, and let it help your practice routine.</p>
       <ul class="list">
-        <li>You can show up every week for 8 weeks, and you'll catch up on the recording if life happens.</li>
-        <li>You'll sing in front of the group even when your nerves say not today.</li>
-        <li>You'll practice between sessions.</li>
-        <li>You'll take notes with an open heart, and you'll cheer for everyone else just as hard.</li>
+        <li><b>A private Telegram group</b> where we stay connected between sessions, celebrate each other’s wins, talk through the hard parts, and share resources and ideas.</li>
+        <li><b>A Feedback topic in Telegram</b> where you can send me clips to view and/or listen to. I’ll give you my feedback on what’s working and what to keep working on.</li>
+        <li><b>Green Room Studio:</b> Our practice app, where you can record yourself throughout the season using your progress playlist. Listen back along the way and hear how far you’ve come.</li>
+        <li><b>The guidebook</b>, a resource with tips for practicing, taking care of your voice and getting the most out of the season.</li>
+        <li><b>Short artistry lessons</b> throughout the season, with a group conversation in Telegram.</li>
       </ul>
+    </div>
+  </div>
+
+  <div class="band" id="about">
+    <div class="wrap about-grid">
+      <div class="portrait" style="max-width:260px"><img src="img/leesh.jpg" alt="Portrait of Leesh"></div>
+      <div>
+        <h2>Hi, I’m Leesh.</h2>
+        <p class="lead">I’m a mom of three, a singer, a songwriter, and the CEO of ElevateHER Voice Studios. Music has been part of my life for as long as I can remember. It’s how I express myself, process life, and connect with parts of myself that sometimes are hard to put into words.</p>
+        <p>I started The Green Room Frequency because I know what it feels like to have a space where you can focus on your craft, be surrounded by other people who love music, and keep growing. I wanted to create something that makes room for that experience, without all the pressure that can sometimes come with it.</p>
+        <details class="story"><summary>My story</summary><div class="body">
+          <p>I started artist development at 13 and continued until I was 20. I spent my Saturdays in classes and my weekdays practicing, preparing for the next time I’d get to perform. I got to work with other singers, dancers, music producers, A&amp;R reps, and industry professionals. I performed on stages that celebrities had performed on, practiced at studios used by touring artists, and got to record in professional recording studios.</p>
+          <p>There was a lot I loved about that experience. I loved being around other creatives, learning, performing, and having something to work toward every week.</p>
+          <p>But growing up, I was usually the only Black girl in my Saturday classes. I didn’t have many other voices around me that sounded like mine. A lot of the other singers had different vocal qualities and strengths, and I was still figuring out my own voice as it changed through my teenage years.</p>
+          <p>I spent a lot of time hearing that my vocals were off. That was seven years of almost. “You’re almost there.” “You’re missing something.” I kept working, kept trying, and eventually developed thicker skin and more confidence in myself. But I was tired. To the people close to me, I started to feel more like a product than a person. Eventually, the pressure got to me, and I stepped away.</p>
+          <p>I found my way back slowly, after college and kids. First, I started singing again. Then posting covers. Then writing my own music. The more I found my way back to creating, the more I realized how much I missed being immersed in music.</p>
+          <p>I also started noticing how many other people wanted a space to sing. Some had stepped away from music. Some wanted to improve but didn’t know where to start. Some couldn’t afford private lessons. Others just needed a little structure, accountability, or people around them who understood what it meant to love singing.</p>
+          <p>I kept thinking about those Saturday classes. Not necessarily the criticism or the pressure, but the feeling of having somewhere to go, something to work toward, and other people who were working on their craft too.</p>
+          <p>That’s a big part of why I created The Green Room Frequency.</p>
+          <p>It’s a virtual space where people can come together, share their voices, learn from guest vocal coaches, and keep growing throughout the season. I want people to have room to explore their own sound, build confidence, and enjoy the process of getting better.</p>
+          <p>My own journey taught me how important it is to have room to discover your voice without constantly feeling like you need to change it to fit someone else’s expectations. That’s something I want to carry into the spaces I create. I want people to have opportunities to learn, explore, experiment, and grow while still making room for what makes their voice their own.</p>
+          <p class="callout">Music is for everyone. Some people are meant to be the messengers.</p>
+        </div></details>
+      </div>
     </div>
   </div>
 
@@ -571,40 +499,32 @@ html.rv .reveal.in{opacity:1;transform:none}
     <div class="wrap faq-grid">
       <div>
         <span class="tag">Questions</span>
-        <h2>Before you join</h2>
-        <p class="lead">Everything you'd want to know before you take a spot. Still got a question? <a href="#contact" style="color:var(--gold2)">Message me</a>.</p>
+        <h2>Frequently Asked Questions</h2>
       </div>
       <div class="faq">
-        <details><summary><span class="n">01</span><span class="q">Do I need to be a good singer?</span><span class="chev"></span></summary>
-          <div class="a"><p>No. You might have been singing for years. You might be just beginning. Skill level doesn't matter here. Mindset does.</p></div></details>
-        <details><summary><span class="n">02</span><span class="q">Who can join?</span><span class="chev"></span></summary>
-          <div class="a"><p>Adults who love to sing and are ready to take it seriously. It's open to everyone: men, women, any race, any background.</p></div></details>
-        <details><summary><span class="n">03</span><span class="q">How long is each class?</span><span class="chev"></span></summary>
-          <div class="a"><p>We meet once a week on Zoom for one hour. Everybody gets a chance to be heard this season, and when it's your turn, you sing a verse and a chorus, nerves and all.</p></div></details>
-        <details><summary><span class="n">04</span><span class="q">What if I miss a week?</span><span class="chev"></span></summary>
-          <div class="a"><p>Life happens. The recording goes to the group so you can catch up.</p></div></details>
-        <details><summary><span class="n">05</span><span class="q">What happens at the showcase?</span><span class="chev"></span></summary>
-          <div class="a"><p>Everyone performs their song live on Zoom, and your friends and family can come watch. It's the week of March 29, 2027 - time TBA.</p></div></details>
-        <details><summary><span class="n">06</span><span class="q">What do I get between classes?</span><span class="chev"></span></summary>
-          <div class="a"><p>A private Telegram group with a Feedback topic where you can send me clips, and Green Room Studio, our practice app, where you record yourself through the season on your progress playlist and hear how far you've come. It also has a practice journal, your song list and the guidebook. You also get short artistry lessons throughout the season, with a group conversation in Telegram.</p></div></details>
-        <details><summary><span class="n">07</span><span class="q">Will you give me exercises or a practice schedule?</span><span class="chev"></span></summary>
-          <div class="a"><p>No. Your practice routine is yours to build. You'll get lessons, notes and resources, and you decide how they help your practice. The goal is to keep showing up and stay accountable.</p></div></details>
-        <details><summary><span class="n">08</span><span class="q">Are you a vocal coach?</span><span class="chev"></span></summary>
-          <div class="a"><p>I didn't go to school to be a vocal coach, and I won't pretend I did. What I do have is years of real experience. I started artist development at 13, and I've worked with other singers, pro dancers, music producers, A&amp;R reps and celebrities. In this room, I keep you accountable, get you singing in front of other singers like you and vocal coaches, and bring in coaches who know their stuff.</p></div></details>
-        <details><summary><span class="n">09</span><span class="q">When can I sign up?</span><span class="chev"></span></summary>
-          <div class="a"><p data-faq-doors>Doors open January 7, 2027, and sign-ups close January 31. There are only 8 spots. <a href="#soundcheck">Put your name on the list</a> and you'll get the link before anybody else.</p></div></details>
-        <details><summary><span class="n">10</span><span class="q">Can I get a refund?</span><span class="chev"></span></summary>
-          <div class="a"><p>All sales are final. There are no refunds once you've paid. The details are in the <a href="#refund">Refund Policy</a>.</p></div></details>
+        <details><summary><span class="n">01</span><span class="q">Will you give me exercises or a practice schedule?</span><span class="chev"></span></summary>
+          <div class="a"><p>No. Your practice routine is yours to build. You’ll get lessons, notes and resources, and you decide how they help your practice. The goal is to keep showing up and stay accountable.</p></div></details>
+        <details><summary><span class="n">02</span><span class="q">Do I have to sing in front of everyone?</span><span class="chev"></span></summary>
+          <div class="a"><p>Sharing your voice is part of the experience, and you’ll have opportunities to sing in front of the group throughout the season. We’ll wrap up with a live virtual showcase during the week of March 29, where members can share what they’ve been working on with friends and family watching on Zoom. We’ll confirm showcase participation and song selections with everyone ahead of time so we can put together the set list.</p></div></details>
+        <details><summary><span class="n">03</span><span class="q">What if I’m a beginner?</span><span class="chev"></span></summary>
+          <div class="a"><p>You’re welcome here! You don’t need years of experience or formal training to join. Whether you’ve been singing for years or are just starting to explore your voice, there’s room for you to learn, share, and grow.</p></div></details>
+        <details><summary><span class="n">04</span><span class="q">What happens if I miss a session?</span><span class="chev"></span></summary>
+          <div class="a"><p>Life happens! We meet once a week on Zoom for one hour. If you miss a session, the recording will be shared with the group so you can catch up.</p></div></details>
+        <details><summary><span class="n">05</span><span class="q">How does feedback work?</span><span class="chev"></span></summary>
+          <div class="a"><p>Guest vocal coaches join us during certain sessions to share their knowledge and feedback. You can also send me clips through the Feedback topic in our private Telegram group. I’ll listen to or watch your clips and share what’s working and what you can keep working on. I don’t provide individual critiques during live sessions.</p></div></details>
+        <details><summary><span class="n">06</span><span class="q">Can I get a refund?</span><span class="chev"></span></summary>
+          <div class="a"><p>All sales are final. There are no refunds once you’ve paid. The details are in the <a href="#refund">Refund Policy</a>.</p></div></details>
       </div>
     </div>
   </div>
 
-  <div class="band cta">
+  <div class="band cta" id="contact">
     <div class="wrap">
-      <h2 id="cta-h">We're getting the room ready.</h2>
-      <p class="lead" id="cta-p">Only 8 spots. Put your name on the list and you'll get the link before anybody else.</p>
-      <div class="btns"><a class="btn gold pay" id="join-cta" href="https://preview.mailerlite.io/forms/2895799/208334766698660916/share" target="_blank" rel="noopener" data-open-label="Join Soundcheck">Put me on the list</a></div>
-      <p class="agree pay-note" hidden>By joining, you agree to the <a href="#terms">Terms &amp; Conditions</a> and <a href="#refund">Refund Policy</a>. Need another way to pay? <a href="#contact">Message me</a>.</p>
+      <h2 id="cta-h">We’re getting the room ready.</h2>
+      <p class="lead" id="cta-p">Soundcheck, Season 1 is almost here. There are only 8 spots available, and sign-ups close January 31. Join the waitlist to be among the first to receive the sign-up link when doors open January 7.</p>
+      <div class="btns"><a class="btn gold pay" id="join-cta" href="https://preview.mailerlite.io/forms/2895799/208334766698660916/share" target="_blank" rel="noopener" data-open-label="Join Soundcheck">Join waitlist</a></div>
+      <p class="agree pay-note" hidden>By joining, you agree to the <a href="#terms">Terms &amp; Conditions</a> and <a href="#refund">Refund Policy</a>. Need another way to pay? <a href="mailto:elevatehervoicestudios@gmail.com">Message me</a>.</p>
+      <p class="reach">Questions? Email <a href="mailto:elevatehervoicestudios@gmail.com">elevatehervoicestudios@gmail.com</a>, or find me on Instagram <a href="https://www.instagram.com/elevate.hervoice" target="_blank" rel="noopener">@elevate.hervoice</a> and Threads <a href="https://www.threads.net/@the.girlinthesong" target="_blank" rel="noopener">@the.girlinthesong</a>.</p>
     </div>
   </div>
 </section>
@@ -865,53 +785,6 @@ html.rv .reveal.in{opacity:1;transform:none}
   </div>
 </section>
 
-<!-- ============ CONTACT ============ -->
-<section data-page="contact">
-  <div class="hero band">
-    <div class="wrap" style="display:block">
-      <p class="by">Contact</p>
-      <h1>Let's talk.</h1>
-      <p class="lead">Questions about Soundcheck, a collab, or you just wanna say hey? Hit me up. Email is the best way to reach me.</p>
-      <ul class="list" style="max-width:620px;margin-top:22px">
-        <li><b>Email:</b> <a href="mailto:elevatehervoicestudios@gmail.com">elevatehervoicestudios@gmail.com</a></li>
-        <li><b>Instagram:</b> <a href="https://www.instagram.com/elevate.hervoice" target="_blank" rel="noopener">@elevate.hervoice</a></li>
-        <li><b>Threads:</b> <a href="https://www.threads.net/@the.girlinthesong" target="_blank" rel="noopener">@the.girlinthesong</a></li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<!-- ============ ABOUT ============ -->
-<section data-page="about">
-  <div class="band hero">
-    <div class="wrap about-grid">
-      <div class="portrait"><img src="img/leesh.jpg" alt="Portrait of Leesh"></div>
-      <div>
-        <p class="by">About</p>
-        <h1>Hi, I'm Leesh.</h1>
-        <p>I started artist development at 13 and stopped at 20. I practiced all week so I could perform on Saturday, and a lot of Saturdays I just heard that my vocals were off.</p>
-        <p>That was 7 years of almost. "You're almost there." "You're missing something." To the people close to me, I started to look like a product instead of a person. The pressure got to me, so I stepped away.</p>
-        <p>I found my way back slowly, after college and kids. First I just started singing again. Then posting. Then writing. Then I wanted to teach and build a community, without calling myself a vocal coach.</p>
-        <p>Even with how my career turned out, I loved those Saturday classes. They were the highlight of my week, and they kept me working hard and getting better at my craft.</p>
-        <p>Now I see so many people longing for a space to sing. Some stopped singing for one reason or another. Some want to get better but don't know how, or can't afford private lessons. Some just don't know where to start. And some need the accountability. The Green Room Frequency is that space, open to all adults.</p>
-        <p class="callout">Here you get cheered on and called out in love. It goes deeper than just singing.</p>
-        <p>I'm not your vocal coach. I bring people into a space to share and grow, I keep you accountable, and I bring in coaches who know their stuff.</p>
-        <p>Music is for everyone. Some people are meant to be the messengers.</p>
-        <a class="threads" href="https://www.threads.net/@the.girlinthesong" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.2 22h-.01c-3 0-5.3-1-6.86-2.96C3.95 17.3 3.24 14.87 3.2 12v-.02c.03-2.88.74-5.3 2.13-7.03C6.9 2.98 9.2 2 12.2 2h.01c2.3.02 4.22.6 5.7 1.75 1.4 1.08 2.38 2.62 2.92 4.57l-1.72.48c-.93-3.3-3.28-4.99-6.98-5.01-2.44.02-4.29.79-5.49 2.28-1.12 1.4-1.7 3.42-1.73 6 .02 2.6.6 4.61 1.73 6 1.2 1.5 3.05 2.27 5.49 2.28 2.2-.01 3.66-.53 4.87-1.72 1.38-1.36 1.36-3.03.92-4.05-.26-.6-.73-1.1-1.37-1.48-.16 1.14-.52 2.06-1.08 2.75-.75.93-1.81 1.44-3.15 1.51-1.02.06-2-.18-2.76-.68-.9-.6-1.42-1.5-1.48-2.55-.06-1.02.35-1.96 1.14-2.64.76-.65 1.82-1.02 3.07-1.1.92-.05 1.78-.01 2.57.12-.1-.6-.31-1.08-.62-1.42-.43-.5-1.1-.75-1.98-.75h-.03c-.7 0-1.66.2-2.27 1.11L8.06 8.6c.82-1.22 2.16-1.9 3.77-1.9h.04c2.7.02 4.3 1.67 4.46 4.55.09.04.18.08.27.13 1.27.6 2.2 1.5 2.69 2.62.68 1.55.74 4.08-1.32 6.1-1.58 1.54-3.49 2.24-6.2 2.26z"/></svg>
-          Follow me on Threads: @the.girlinthesong
-        </a>
-      </div>
-    </div>
-  </div>
-  <div class="band cream">
-    <div class="wrap split">
-      <div><h2>Come sing with us.</h2><p class="lead">Season 1 of Soundcheck has 8 spots.</p></div>
-      <div class="btns" style="align-self:center"><a class="btn gold" href="#soundcheck">See Soundcheck</a></div>
-    </div>
-  </div>
-</section>
-
 </main>
 
 <footer class="band">
@@ -927,7 +800,7 @@ html.rv .reveal.in{opacity:1;transform:none}
 <script>
 {
   /* ---- Leesh: put the Season 1 start date between the quotes, e.g. "Tuesday, February 3, 2027" ---- */
-  const START_DATE = "the week of February 8, 2027";
+  const START_DATE = "The week of February 8, 2027";
 
   if (START_DATE) document.getElementById('start-date').textContent = START_DATE;
 
@@ -940,7 +813,7 @@ html.rv .reveal.in{opacity:1;transform:none}
   const DOORS_OPEN = false;
   const LIST_LINK = "https://preview.mailerlite.io/forms/2895799/208334766698660916/share";
   const STRIPE_LINK = "https://buy.stripe.com/00w28l1pWbeHedfgm08k805";
-  const DOORS_DATE = "January 7";
+  const DOORS_DATE = "January 7, 2027";
   /* DOORS_AT and CLOSE_AT drive the countdown and the moving strip of dates at the top.
      Times are Pacific. The countdown counts to doors open, then to sign-ups closing, then hides. */
   const DOORS_AT = "2027-01-07T00:00:00-08:00";
@@ -952,17 +825,14 @@ html.rv .reveal.in{opacity:1;transform:none}
     if (DOORS_OPEN) {
       pays.forEach(a => { if (okLink(STRIPE_LINK)) { a.href = STRIPE_LINK; a.textContent = a.dataset.openLabel; } });
       document.getElementById('doors-date').closest('p').hidden = true;
-      document.getElementById('season-h').textContent = 'Season 1 is open';
+      const sh = document.getElementById('season-h'); if (sh) sh.textContent = 'Season 1 is open';
       document.getElementById('cta-h').textContent = 'Take one of the 8 spots.';
       document.getElementById('cta-p').textContent = "$144 for 8 weeks plus the showcase. You'll pay securely on Stripe.";
       document.querySelectorAll('.pay-note').forEach(n => { n.hidden = false; });
     } else {
-      document.getElementById('season-h').textContent = 'Season 1: doors open ' + (DOORS_DATE || 'soon');
-      document.getElementById('cta-h').textContent = "We're getting the room ready.";
-      document.getElementById('cta-p').textContent = "Only 8 spots. Put your name on the list and you'll get the link before anybody else.";
       document.querySelectorAll('.pay-note').forEach(n => { n.hidden = true; });
       pays.forEach(a => {
-        if (okLink(LIST_LINK)) { a.href = LIST_LINK; a.textContent = 'Put me on the list'; }
+        if (okLink(LIST_LINK)) { a.href = LIST_LINK; a.textContent = 'Join waitlist'; }
         else { a.removeAttribute('href'); a.removeAttribute('target'); a.setAttribute('aria-disabled', 'true'); a.style.cursor = 'default'; a.textContent = 'Doors open soon'; }
       });
     }
@@ -1007,7 +877,7 @@ html.rv .reveal.in{opacity:1;transform:none}
     function draw() {
       const t = Date.now();
       let target = 0, label = '';
-      if (!DOORS_OPEN && t < doorsAt) { target = doorsAt; label = 'Doors open in'; }
+      if (!DOORS_OPEN && t < doorsAt) { target = doorsAt; label = 'Doors open January 7'; }
       else if (!DOORS_OPEN && t < closeAt) { label = 'today'; }
       else if (DOORS_OPEN && t < closeAt) { target = closeAt; label = 'Sign-ups close in'; }
       counts.forEach(c => {
